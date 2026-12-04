@@ -7,7 +7,7 @@
     "negative": 8,
     "positive_min_side": 20
   },
-  "bank_revision": "PSCVBANK2",
+  "bank_revision": "SHEEPREG1",
   "entries": [
     {
       "task_id": "shear_sheep",
@@ -206,38 +206,39 @@
         1.0
       ],
       "source_roi_xyxy": [
-        30,
-        31,
-        65,
-        66
+        35,
+        36,
+        63,
+        70
       ],
       "source_roi_normalized": [
-        0.3125,
-        0.3229166666666667,
-        0.6770833333333334,
-        0.6875
+        0.3645833333333333,
+        0.375,
+        0.65625,
+        0.7291666666666666
       ],
-      "annotation": "原生 RGB 可见白羊，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "41591bc6ca25aac9386c10b07cb5c92172f770c44969fd41cbfc307209e473b4",
-      "world_group": 2511982,
-      "world_seed": 7413400,
-      "source_replay": "shear_sheep-fixture-7413400.npz",
+      "annotation": "平原日间白羊侧身，前景高草遮挡腿部，头部和躯干可辨。",
+      "sha256": "dea158a745f9f56751b6f33dffaddfff1b59244236ed1a387d1984c3a514ca1e",
+      "world_group": 6485988,
+      "world_seed": 7426800,
+      "source_replay": "shear_sheep-fixture-7426800.npz",
       "frame": 5,
-      "source_sha256": "3f3c7153f3d29dee3dbd9d05cc49db2126aaca9302053f8518e7d91f1be54df7",
-      "mission_sha256": "bc280c7ab61251d04bd0ee32ee243b9eeecb1da7a7806e325fd18f4af97ece29",
+      "source_sha256": "9e4e57d520715b1e8723c3f3fcb7fc5fe18a9f631369f8b296f80fdf160efe22",
+      "mission_sha256": "134d195ab23b492b797275492b20936581a08c27c10440d6535e8e339869637d",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "97ce534a72926acddbe0624280196a1ab4eb7ea76016aedaf74805b8817e65d5",
+      "source_frame_rgb_sha256": "28e71eb39596c38c78941180ad2e1a70e033acc092694e9dbe232e1d20b4c6f9",
       "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
+      "source_scene": "SHEEPREG1_0",
       "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
       "center_ray": {
-        "block": "grass block",
+        "block": "grass",
         "entity": "sheep"
       },
-      "source_camera": "/tp @p 15.6500 4.0000 1.5600 -23.6604 16.8130"
+      "source_camera": "/tp @p 18.9500 4.0000 1.3500 8.1301 10.3303",
+      "view_label": "草遮挡"
     },
     {
       "task_id": "shear_sheep",
@@ -344,38 +345,39 @@
         1.0
       ],
       "source_roi_xyxy": [
-        29,
-        31,
-        70,
-        67
+        36,
+        39,
+        60,
+        66
       ],
       "source_roi_normalized": [
-        0.3020833333333333,
-        0.3229166666666667,
-        0.7291666666666666,
-        0.6979166666666666
+        0.375,
+        0.40625,
+        0.625,
+        0.6875
       ],
-      "annotation": "原生 RGB 可见白羊，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "9691a7fd4e0359760ae9b9090be0fa97be8969bd791b2dfafa513b8d3eb4cc6c",
-      "world_group": 2511982,
-      "world_seed": 7413400,
-      "source_replay": "shear_sheep-fixture-7413400.npz",
-      "frame": 11,
-      "source_sha256": "3f3c7153f3d29dee3dbd9d05cc49db2126aaca9302053f8518e7d91f1be54df7",
-      "mission_sha256": "bc280c7ab61251d04bd0ee32ee243b9eeecb1da7a7806e325fd18f4af97ece29",
+      "annotation": "相机距羊约 5 米，原生画面中的白羊较小；裁剪保留完整轮廓和少量草地。",
+      "sha256": "b391eac64d781749b3648ab5474775279057f373cb75e367392059da5e7d2c03",
+      "world_group": 6485988,
+      "world_seed": 7426800,
+      "source_replay": "shear_sheep-fixture-7426800.npz",
+      "frame": 2,
+      "source_sha256": "9e4e57d520715b1e8723c3f3fcb7fc5fe18a9f631369f8b296f80fdf160efe22",
+      "mission_sha256": "134d195ab23b492b797275492b20936581a08c27c10440d6535e8e339869637d",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "91ee2e8e3846e4f703f537040ad7a393e93c834ba857debe1a668e22c0e85021",
+      "source_frame_rgb_sha256": "2791741766c5b2a93abfb513e6a730316adc162b3af9cbb85d42ee87e3cdcb51",
       "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
+      "source_scene": "SHEEPREG1_0",
       "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
       "center_ray": {
-        "block": "grass block",
+        "block": "grass",
         "entity": "sheep"
       },
-      "source_camera": "/tp @p 32.0500 4.0000 0.7300 -9.2274 12.8470"
+      "source_camera": "/tp @p -0.9000 4.0000 -0.4000 -15.9454 6.4931",
+      "view_label": "中远景白羊"
     },
     {
       "task_id": "shear_sheep",
@@ -482,38 +484,39 @@
         1.0
       ],
       "source_roi_xyxy": [
-        24,
-        27,
-        70,
-        65
+        33,
+        35,
+        63,
+        73
       ],
       "source_roi_normalized": [
-        0.25,
-        0.28125,
-        0.7291666666666666,
-        0.6770833333333334
+        0.34375,
+        0.3645833333333333,
+        0.65625,
+        0.7604166666666666
       ],
-      "annotation": "原生 RGB 可见白羊，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "a28b39055d324b97a0b65015f665efed18206cc9cce82aa37aac6f81b8b6792c",
-      "world_group": 11694845,
-      "world_seed": 7413401,
-      "source_replay": "shear_sheep-fixture-7413401.npz",
+      "annotation": "傍晚光照下从斜后方观察白羊，保留背线、侧面及腿部。",
+      "sha256": "e6cb9d1977683fb0a48b7b7da08ff1e7171455841add6a73122d68f42e2f7bb7",
+      "world_group": 12946774,
+      "world_seed": 7426801,
+      "source_replay": "shear_sheep-fixture-7426801.npz",
       "frame": 8,
-      "source_sha256": "e7ee025e3b2d0ae651224a392cc1a3c14f46fd6cfc2370797f3abe1750b298d4",
-      "mission_sha256": "caaf20935d623b5685ebe5f9b83afae10e6226896d1aae0f47788b474d5722d7",
+      "source_sha256": "eff342c836849a50b8823a1ef1a8afa79d886be4504fe28fa76e66fb5e1d428d",
+      "mission_sha256": "2defb0ce6f0c4a72d205fecc36bc4287880fe9d50d6e27c4e8079d4df420e229",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "7e83c2a81218377174f64cd39c15f20ca1fbc19c999e7b3297b6b3352d03aeb8",
+      "source_frame_rgb_sha256": "df73480f7dbdf1738cf67887a2bbd4b892d6883697f8cb3c81f38fe33966157d",
       "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 1,
+      "source_scene": "SHEEPREG1_1",
       "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
       "center_ray": {
         "block": "grass block",
         "entity": "sheep"
       },
-      "source_camera": "/tp @p 32.5000 4.0000 2.0000 -0.0000 23.1063"
+      "source_camera": "/tp @p 35.3000 4.0000 1.8000 -23.9625 11.1060",
+      "view_label": "傍晚斜后方"
     },
     {
       "task_id": "shear_sheep",
@@ -703,7 +706,7 @@
       "task_id": "shear_sheep",
       "split": "train",
       "role": "negative",
-      "path": "negative_quartz_004.png",
+      "path": "negative_sun_sky_004.png",
       "review_id": "N04",
       "roi": [
         0.0,
@@ -712,38 +715,39 @@
         1.0
       ],
       "source_roi_xyxy": [
-        24,
-        13,
-        75,
-        61
+        35,
+        0,
+        61,
+        27
       ],
       "source_roi_normalized": [
-        0.25,
-        0.13541666666666666,
-        0.78125,
-        0.6354166666666666
+        0.3645833333333333,
+        0.0,
+        0.6354166666666666,
+        0.28125
       ],
-      "annotation": "石英块干扰样本，画面取自独立的无目标取景区。",
-      "sha256": "36cc3e03e83e69d9ed719a7b7135f32b6709405bfd0b61024e5f75fb300018d9",
-      "world_group": 11694845,
-      "world_seed": 7413401,
-      "source_replay": "shear_sheep-fixture-7413401.npz",
-      "frame": 19,
-      "source_sha256": "e7ee025e3b2d0ae651224a392cc1a3c14f46fd6cfc2370797f3abe1750b298d4",
-      "mission_sha256": "caaf20935d623b5685ebe5f9b83afae10e6226896d1aae0f47788b474d5722d7",
+      "annotation": "白色方形太阳及周围蓝天，区域内无羊。",
+      "sha256": "89b563c77f9288ecd799319f472b87fccf1a3a34495e510da1872039c69717ff",
+      "world_group": 6485988,
+      "world_seed": 7426800,
+      "source_replay": "shear_sheep-fixture-7426800.npz",
+      "frame": 12,
+      "source_sha256": "9e4e57d520715b1e8723c3f3fcb7fc5fe18a9f631369f8b296f80fdf160efe22",
+      "mission_sha256": "134d195ab23b492b797275492b20936581a08c27c10440d6535e8e339869637d",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "fb8773b3bb91667e2f4cdcf9562a165e7eeed4a7497a9a29c0979020bf343d48",
+      "source_frame_rgb_sha256": "e84d1eb55b0667b1480f811da9c04ea57253182107a372e477da054599b772aa",
       "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 1,
+      "source_scene": "SHEEPREG1_0",
       "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
       "center_ray": {
-        "block": "block of quartz",
+        "block": "air",
         "entity": "null"
       },
-      "source_camera": "/tp @p 47.8000 4.0000 42.9600 -18.9390 8.1794"
+      "source_camera": "/tp @p 14.5000 4.0000 -18.5000 -90.0000 -32.0000",
+      "view_label": "日间太阳与天空"
     },
     {
       "task_id": "shear_sheep",
