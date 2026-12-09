@@ -1,6 +1,6 @@
 """Training architecture identity, separate from frozen-policy overrides and wire versions."""
 
-ENGINEERING_VERSION = "GRACE-1.0.2"
+ENGINEERING_VERSION = "GRACE-1.0.5"
 BASELINE_VERSION = "VN4R3D2P3R1"
 BASELINE_COMMIT = "f6ee70d9"
 

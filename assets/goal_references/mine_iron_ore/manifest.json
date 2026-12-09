@@ -1,19 +1,34 @@
 {
   "version": 1,
   "task_id": "mine_iron_ore",
+  "bank_revision": "IRONREG2",
   "curation": {
     "protocol": "compact_v1",
     "positive": 12,
     "negative": 8,
     "positive_min_side": 20
   },
-  "bank_revision": "PSCVBANK2",
+  "provenance": {
+    "archive": "project_archive_20261106/author_5tasks_20episodes",
+    "supplementary_worlds": [
+      7721601,
+      7721602,
+      7721603,
+      7721604,
+      7721681
+    ],
+    "source_partition": "original policy evaluation episodes repurposed for gallery curation",
+    "world_identity": "unique forced-reset episode groups; actual world seeds were not archived",
+    "rgb_pipeline": "HUD-suppressed original RGB panel decoded from H.264, resized to 96x96 with INTER_AREA, then cropped",
+    "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
+    "negative_selection": "rank 9x9 policy heatmap windows and visually verify target-absent RGB crops"
+  },
   "entries": [
     {
       "task_id": "mine_iron_ore",
       "split": "train",
       "role": "positive",
-      "path": "positive_iron_stone_ledge_001.png",
+      "path": "positive_dark_vein_001.png",
       "review_id": "P01",
       "roi": [
         0.0,
@@ -21,45 +36,50 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        21,
-        26,
-        75,
-        64
+      "annotation": "原版评测 · 暗处矿脉",
+      "sha256": "ce8eed89b767dcfff85654e9f73ca1f76c7bba509784a38968d3864c558e46e5",
+      "world_group": 3475451,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "mine_iron_ore/run_00/videos/episode_004.mp4",
+      "source_video_sha256": "bcae62367575ffa1af73fba28c9d203b03ce73c80562b040610e50a4d5546b6a",
+      "source_trace": "mine_iron_ore/run_00/traces/episode_004.jsonl",
+      "source_episode": 4,
+      "source_episode_seed": 4,
+      "frame": 1011,
+      "biome_id": 4,
+      "camera_position_xyz": [
+        131.45201110839844,
+        45.0,
+        246.6686248779297
       ],
-      "source_roi_normalized": [
-        0.21875,
-        0.2708333333333333,
-        0.78125,
-        0.6666666666666666
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见俯视石阶铁矿，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "cc65fc7eefaba7b07eed47db1507c68b23a0685d88bc93560069ae873c05a4ee",
-      "world_group": 5940593,
-      "world_seed": 7413300,
-      "source_replay": "mine_iron_ore-fixture-7413300.npz",
-      "frame": 0,
-      "source_sha256": "2b03206ce046dc458c360081746c04f4c96410dd2f9d8b1dd98e92f66d86e079",
-      "mission_sha256": "29c8c31c877f9074765bb5a747a34a820b618b6c76b04b12749c391b6d7b4d0d",
+      "source_frame_rgb_sha256": "1b27cfdabf975565fee42a963a0180893b44601fe0ab7c67e200a1294569c531",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "8ca80cb5198882dc032aa3f2c37243e34f020fd14605952d4776fad422bf76c8",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "iron ore",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 0.5000 4.0000 1.3000 -2.9866 48.6827"
+      "source_roi_xyxy": [
+        24,
+        4,
+        61,
+        34
+      ],
+      "source_roi_normalized": [
+        0.25,
+        0.041666666666666664,
+        0.6354166666666666,
+        0.3541666666666667
+      ],
+      "first_success_step": 1027
     },
     {
       "task_id": "mine_iron_ore",
       "split": "train",
       "role": "positive",
-      "path": "positive_iron_stone_ledge_002.png",
+      "path": "positive_lit_vein_002.png",
       "review_id": "P02",
       "roi": [
         0.0,
@@ -67,45 +87,49 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        21,
-        28,
-        76,
-        62
+      "annotation": "原版评测 · 亮处铁矿",
+      "sha256": "baf45c62fdf5301cceac43d4d1c069805831bc19a2aed37021aa091a15963b19",
+      "world_group": 12328316,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "mine_iron_ore/run_00/videos/episode_017.mp4",
+      "source_video_sha256": "9b2d22ef036eb019ca668d1fee4fad0f2f0ce8c388f47bb047267abcf868a326",
+      "source_trace": "mine_iron_ore/run_00/traces/episode_017.jsonl",
+      "source_episode": 17,
+      "source_episode_seed": 17,
+      "frame": 272,
+      "biome_id": 1,
+      "camera_position_xyz": [
+        147.6999969482422,
+        59.0,
+        237.59068298339844
       ],
-      "source_roi_normalized": [
-        0.21875,
-        0.2916666666666667,
-        0.7916666666666666,
-        0.6458333333333334
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见俯视石阶铁矿，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "2c383a1cdda1ef2ec11a1ffb993c8df9506b442da5c732c9a8b040b327bdaa14",
-      "world_group": 5940593,
-      "world_seed": 7413300,
-      "source_replay": "mine_iron_ore-fixture-7413300.npz",
-      "frame": 1,
-      "source_sha256": "2b03206ce046dc458c360081746c04f4c96410dd2f9d8b1dd98e92f66d86e079",
-      "mission_sha256": "29c8c31c877f9074765bb5a747a34a820b618b6c76b04b12749c391b6d7b4d0d",
+      "source_frame_rgb_sha256": "74c2aaad458fdfe4055a12a22f3369e8cbac9e55b96caceee60b85685e637e5a",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "2bd29654f6e248ebc83e4f360b61617669b2a42617d64d1d2928605a0d1867e1",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "iron ore",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p -0.3000 4.0000 1.6000 -24.7024 49.9614"
+      "source_roi_xyxy": [
+        2,
+        23,
+        35,
+        55
+      ],
+      "source_roi_normalized": [
+        0.020833333333333332,
+        0.23958333333333334,
+        0.3645833333333333,
+        0.5729166666666666
+      ]
     },
     {
       "task_id": "mine_iron_ore",
       "split": "train",
       "role": "positive",
-      "path": "positive_iron_stone_ledge_003.png",
+      "path": "positive_lit_sidewall_003.png",
       "review_id": "P03",
       "roi": [
         0.0,
@@ -113,45 +137,49 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        24,
-        29,
-        77,
-        69
+      "annotation": "原版评测 · 亮处侧壁",
+      "sha256": "ec5eae99aefc9eadd78707a34be65548663bd6bee2f324cacf338487db10bf5e",
+      "world_group": 12328316,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "mine_iron_ore/run_00/videos/episode_017.mp4",
+      "source_video_sha256": "9b2d22ef036eb019ca668d1fee4fad0f2f0ce8c388f47bb047267abcf868a326",
+      "source_trace": "mine_iron_ore/run_00/traces/episode_017.jsonl",
+      "source_episode": 17,
+      "source_episode_seed": 17,
+      "frame": 517,
+      "biome_id": 1,
+      "camera_position_xyz": [
+        145.3000030517578,
+        59.0,
+        237.6999969482422
       ],
-      "source_roi_normalized": [
-        0.25,
-        0.3020833333333333,
-        0.8020833333333334,
-        0.71875
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见俯视石阶铁矿，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "cb3bd5362af3d3e82810f1347036c8ac4d4c4c3d723ddaf0edd85f72eaad434b",
-      "world_group": 5940593,
-      "world_seed": 7413300,
-      "source_replay": "mine_iron_ore-fixture-7413300.npz",
-      "frame": 3,
-      "source_sha256": "2b03206ce046dc458c360081746c04f4c96410dd2f9d8b1dd98e92f66d86e079",
-      "mission_sha256": "29c8c31c877f9074765bb5a747a34a820b618b6c76b04b12749c391b6d7b4d0d",
+      "source_frame_rgb_sha256": "888bedca431af40a187c56b0f0e7260c4fad3ab9f077e2e2d3af9edf35cf8749",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "ac4cab548c325c00717fea0363b60ead7d23a544e6cc85367bfaa05a4aefa64b",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "iron ore",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p -0.7500 4.0000 1.3500 -31.3368 44.8443"
+      "source_roi_xyxy": [
+        66,
+        34,
+        91,
+        57
+      ],
+      "source_roi_normalized": [
+        0.6875,
+        0.3541666666666667,
+        0.9479166666666666,
+        0.59375
+      ]
     },
     {
       "task_id": "mine_iron_ore",
       "split": "train",
       "role": "positive",
-      "path": "positive_iron_andesite_ledge_004.png",
+      "path": "positive_cave_column_004.png",
       "review_id": "P04",
       "roi": [
         0.0,
@@ -159,45 +187,69 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        23,
-        23,
-        77,
-        64
+      "annotation": "洞壁纵向矿带",
+      "sha256": "ec6ed0e31d3c73568f406055efb97cc793f507dc9265b1a6c8aebc0b638fb9d4",
+      "world_group": 16134301,
+      "world_seed": 7721601,
+      "source_kind": "MineDojo natural default world; camera in spectator mode; HUD suppressed",
+      "source_capture": "LOGIRONREG1_20261209/world_7721601/capture.json",
+      "source_capture_sha256": "48ffdb607378736af71e09682ad6628f8eef8c613ac6feb1bc076aba6bd59381",
+      "source_replay": "LOGIRONREG1_20261209/world_7721601/rgb.npz",
+      "source_sha256": "821b3c589123e53a3cbbe4a83f1e0d27b0b0c2f3dce14092769d0429d729fc5c",
+      "mission_sha256": "c18a99b358055bbe3cc616d80fe604ef3484894e3a4d073b7b765631223b48a9",
+      "frame": 4,
+      "biome_id": 4,
+      "camera_position_xyz": [
+        -107.5,
+        50.880001068115234,
+        275.5
       ],
-      "source_roi_normalized": [
-        0.23958333333333334,
-        0.23958333333333334,
-        0.8020833333333334,
-        0.6666666666666666
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见俯视石阶铁矿，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "e2649b5790913a2eb64f8bb0990b5a8f127a4200fa8c924969743c2bcd5e657e",
-      "world_group": 2411935,
-      "world_seed": 7413301,
-      "source_replay": "mine_iron_ore-fixture-7413301.npz",
-      "frame": 2,
-      "source_sha256": "43c68d2c7fd81564fd036a79672cb6f8ef692c80ea58b49cd58cacaefa667a9c",
-      "mission_sha256": "bc99050d1c5b15d9c134d1128bbdf47cb9f65c775b9fb397e7802014eacdb87b",
+      "source_frame_rgb_sha256": "0f98c9afc33748ad6cd134613253e1c3066dbb68446b894bde264d48e0e04369",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "d1895dcaabf50963d3620d5a5606b25c642cbcbddf68ec7d7d2356331f856a93",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 1,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "iron ore",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 1.4000 4.0000 1.8500 24.0232 53.8227"
+      "source_roi_xyxy": [
+        30,
+        6,
+        61,
+        64
+      ],
+      "source_roi_normalized": [
+        0.3125,
+        0.0625,
+        0.6354166666666666,
+        0.6666666666666666
+      ],
+      "center_ray": "iron ore",
+      "nearby_rays": [
+        "stone",
+        "stone",
+        "stone",
+        "stone",
+        "iron ore",
+        "stone",
+        "dirt",
+        "dirt",
+        "dirt"
+      ],
+      "ore_xyz": [
+        -110,
+        52,
+        277
+      ],
+      "source_camera": "/tp @p -107.5000 50.8800 275.5000 45.0000 -0.0000",
+      "center_ray_distance_blocks": 2.122
     },
     {
       "task_id": "mine_iron_ore",
       "split": "train",
       "role": "positive",
-      "path": "positive_iron_granite_cave_005.png",
+      "path": "positive_cave_ledge_005.png",
       "review_id": "P05",
       "roi": [
         0.0,
@@ -205,45 +257,69 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        22,
-        9,
-        69,
-        60
+      "annotation": "低光 · 岩台矿斑",
+      "sha256": "1bfebda78bba13c6ddc78d5d81a905bfc820cc67c6cc249adb7c9ad3306b9486",
+      "world_group": 3662226,
+      "world_seed": 7721602,
+      "source_kind": "MineDojo natural default world; camera in spectator mode; HUD suppressed",
+      "source_capture": "LOGIRONREG1_20261209/world_7721602/capture.json",
+      "source_capture_sha256": "3a83df2432b40165248d0f79f0b9a4e22a6bd6f4164765334d8e808f3460bf80",
+      "source_replay": "LOGIRONREG1_20261209/world_7721602/rgb.npz",
+      "source_sha256": "ca176f456c1ea832169e2b3594ce0b78b6b3657a5ab19beaa213f9d7c853871b",
+      "mission_sha256": "a757cfbaf8e3aa3b97311c710eeb4bae2f1f5e6a6349e813909d00fe9af676b2",
+      "frame": 3,
+      "biome_id": 18,
+      "camera_position_xyz": [
+        136.5,
+        54.880001068115234,
+        258.5
       ],
-      "source_roi_normalized": [
-        0.22916666666666666,
-        0.09375,
-        0.71875,
-        0.625
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见花岗岩洞铁矿，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "9574f063562956de1bce14631e92bf7c7747a45ff613d35eae50819150997ac7",
-      "world_group": 5940593,
-      "world_seed": 7413300,
-      "source_replay": "mine_iron_ore-fixture-7413300.npz",
-      "frame": 4,
-      "source_sha256": "2b03206ce046dc458c360081746c04f4c96410dd2f9d8b1dd98e92f66d86e079",
-      "mission_sha256": "29c8c31c877f9074765bb5a747a34a820b618b6c76b04b12749c391b6d7b4d0d",
+      "source_frame_rgb_sha256": "f0cd565a90f85fdfbc59b9813f417dfc1b58016a70b274c22f809855a35b2cbc",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "fcdedd98aa316f9a13e464e170bd2e718e1cc987f60389b5a3b47486d06feb6d",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "iron ore",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 16.5000 4.0000 2.7500 -0.0000 15.2163"
+      "source_roi_xyxy": [
+        22,
+        39,
+        57,
+        65
+      ],
+      "source_roi_normalized": [
+        0.22916666666666666,
+        0.40625,
+        0.59375,
+        0.6770833333333334
+      ],
+      "center_ray": "iron ore",
+      "nearby_rays": [
+        "stone",
+        "stone",
+        "stone",
+        "stone",
+        "iron ore",
+        "stone",
+        "stone",
+        "stone",
+        "stone"
+      ],
+      "ore_xyz": [
+        134,
+        54,
+        258
+      ],
+      "source_camera": "/tp @p 136.5000 54.8800 258.5000 90.0000 45.0000",
+      "center_ray_distance_blocks": 2.121
     },
     {
       "task_id": "mine_iron_ore",
       "split": "train",
       "role": "positive",
-      "path": "positive_iron_granite_cave_006.png",
+      "path": "positive_lava_lit_roof_006.png",
       "review_id": "P06",
       "roi": [
         0.0,
@@ -251,45 +327,69 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        25,
-        16,
-        69,
-        62
+      "annotation": "亮处 · 仰视矿斑",
+      "sha256": "f31f419c3e3f5ef28634cab15729a109d34c53f54e3522c712053facb6910f65",
+      "world_group": 4965459,
+      "world_seed": 7721603,
+      "source_kind": "MineDojo natural default world; camera in spectator mode; HUD suppressed",
+      "source_capture": "LOGIRONREG1_20261209/world_7721603/capture.json",
+      "source_capture_sha256": "c7a57661b376675bf936eebab82d71540550db9653e2810e48726d905ddc5987",
+      "source_replay": "LOGIRONREG1_20261209/world_7721603/rgb.npz",
+      "source_sha256": "a23e256a01c78f7068ab655e6e4d61665d31d7bef4135ccb8c842e5cb7ba7129",
+      "mission_sha256": "af28beb72cc4086bf204ca320cfd4c73cd0ac1df32cf7a0eb7f5f2ce66570247",
+      "frame": 2,
+      "biome_id": 1,
+      "camera_position_xyz": [
+        -181.5,
+        44.880001068115234,
+        157.5
       ],
-      "source_roi_normalized": [
-        0.2604166666666667,
-        0.16666666666666666,
-        0.71875,
-        0.6458333333333334
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见花岗岩洞铁矿，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "0271b8f7f4c05035bc56070358fa37326dc9559519707fec23775cded68f22b9",
-      "world_group": 5940593,
-      "world_seed": 7413300,
-      "source_replay": "mine_iron_ore-fixture-7413300.npz",
-      "frame": 5,
-      "source_sha256": "2b03206ce046dc458c360081746c04f4c96410dd2f9d8b1dd98e92f66d86e079",
-      "mission_sha256": "29c8c31c877f9074765bb5a747a34a820b618b6c76b04b12749c391b6d7b4d0d",
+      "source_frame_rgb_sha256": "b5ccc1f9cf05079f20be2fefd6468f664dea2a95217d5f2f4a63e470cbf47255",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "9869de7497c101323c9b88746bf8d79364d334f1883e4f8301f3c4f226b73371",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "iron ore",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 15.8000 4.0000 2.4600 -24.4440 0.6774"
+      "source_roi_xyxy": [
+        43,
+        25,
+        84,
+        61
+      ],
+      "source_roi_normalized": [
+        0.4479166666666667,
+        0.2604166666666667,
+        0.875,
+        0.6354166666666666
+      ],
+      "center_ray": "iron ore",
+      "nearby_rays": [
+        "lava",
+        "lava",
+        "lava",
+        "stone",
+        "iron ore",
+        "stone",
+        "stone",
+        "stone",
+        "stone"
+      ],
+      "ore_xyz": [
+        -181,
+        47,
+        158
+      ],
+      "source_camera": "/tp @p -181.5000 44.8800 157.5000 -45.0000 -35.2644",
+      "center_ray_distance_blocks": 0.866
     },
     {
       "task_id": "mine_iron_ore",
       "split": "train",
       "role": "positive",
-      "path": "positive_iron_granite_cave_007.png",
+      "path": "positive_ravine_wall_007.png",
       "review_id": "P07",
       "roi": [
         0.0,
@@ -297,45 +397,69 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        10,
-        16,
-        79,
-        67
+      "annotation": "低光 · 裂谷侧壁",
+      "sha256": "f075d8b293f3b2ba2e82d3750dfd8043d61a9e76687a25a683d553c0e308d1a9",
+      "world_group": 4965459,
+      "world_seed": 7721603,
+      "source_kind": "MineDojo natural default world; camera in spectator mode; HUD suppressed",
+      "source_capture": "LOGIRONREG1_20261209/world_7721603/capture.json",
+      "source_capture_sha256": "c7a57661b376675bf936eebab82d71540550db9653e2810e48726d905ddc5987",
+      "source_replay": "LOGIRONREG1_20261209/world_7721603/rgb.npz",
+      "source_sha256": "a23e256a01c78f7068ab655e6e4d61665d31d7bef4135ccb8c842e5cb7ba7129",
+      "mission_sha256": "af28beb72cc4086bf204ca320cfd4c73cd0ac1df32cf7a0eb7f5f2ce66570247",
+      "frame": 4,
+      "biome_id": 3,
+      "camera_position_xyz": [
+        -206.5,
+        24.8799991607666,
+        178.5
       ],
-      "source_roi_normalized": [
-        0.10416666666666667,
-        0.16666666666666666,
-        0.8229166666666666,
-        0.6979166666666666
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见花岗岩洞铁矿，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "fdbdd2062729fe9523eeb140cbee8916f44588d66a329797f6360d48d22cd29a",
-      "world_group": 5940593,
-      "world_seed": 7413300,
-      "source_replay": "mine_iron_ore-fixture-7413300.npz",
-      "frame": 6,
-      "source_sha256": "2b03206ce046dc458c360081746c04f4c96410dd2f9d8b1dd98e92f66d86e079",
-      "mission_sha256": "29c8c31c877f9074765bb5a747a34a820b618b6c76b04b12749c391b6d7b4d0d",
+      "source_frame_rgb_sha256": "0cfd909a81b95ec1ead46db2f96bf4a3973f8ec6d4d9ba58835e05ee49025b1c",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "d3aaf292df72d5bdfc6fd591fbe3f10e5a7384cf53ab2702487a1ea4cef70e56",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "iron ore",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 17.3200 4.0000 2.1400 23.7908 17.4765"
+      "source_roi_xyxy": [
+        30,
+        24,
+        56,
+        61
+      ],
+      "source_roi_normalized": [
+        0.3125,
+        0.25,
+        0.5833333333333334,
+        0.6354166666666666
+      ],
+      "center_ray": "iron ore",
+      "nearby_rays": [
+        "dirt",
+        "dirt",
+        "dirt",
+        "stone",
+        "iron ore",
+        "stone",
+        "stone",
+        "stone",
+        "stone"
+      ],
+      "ore_xyz": [
+        -205,
+        26,
+        180
+      ],
+      "source_camera": "/tp @p -206.5000 24.8800 178.5000 -45.0000 -0.0000",
+      "center_ray_distance_blocks": 2.121
     },
     {
       "task_id": "mine_iron_ore",
       "split": "train",
       "role": "positive",
-      "path": "positive_iron_andesite_cave_008.png",
+      "path": "positive_cave_oblique_008.png",
       "review_id": "P08",
       "roi": [
         0.0,
@@ -343,45 +467,69 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        25,
-        9,
-        69,
-        62
+      "annotation": "低光 · 斜视矿带",
+      "sha256": "ad2c36b6363a5e281dd1b805ac0a1ed7359f60e432b61d5d26a4a9cd6396efef",
+      "world_group": 2346707,
+      "world_seed": 7721604,
+      "source_kind": "MineDojo natural default world; camera in spectator mode; HUD suppressed",
+      "source_capture": "LOGIRONREG1_20261209/world_7721604/capture.json",
+      "source_capture_sha256": "e96e30e21d5b72418935437eff466471d39cca05fce8ca3bf88990623b499c63",
+      "source_replay": "LOGIRONREG1_20261209/world_7721604/rgb.npz",
+      "source_sha256": "5c3330766b7e110606cff95a623618b0e0b0a6d79d7dc69bb9bef0f33d1f34d6",
+      "mission_sha256": "0bc623867a65187115f0bccb4148eb145d6c7b17c0050739b18537741d070510",
+      "frame": 4,
+      "biome_id": 16,
+      "camera_position_xyz": [
+        219.5,
+        31.8799991607666,
+        -6.5
       ],
-      "source_roi_normalized": [
-        0.2604166666666667,
-        0.09375,
-        0.71875,
-        0.6458333333333334
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见安山岩洞铁矿，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "d07f8c726d7cedbcfbd22b6662c436ec1a259cb547bafbe39fbe75a48e6ecc4c",
-      "world_group": 5940593,
-      "world_seed": 7413300,
-      "source_replay": "mine_iron_ore-fixture-7413300.npz",
-      "frame": 8,
-      "source_sha256": "2b03206ce046dc458c360081746c04f4c96410dd2f9d8b1dd98e92f66d86e079",
-      "mission_sha256": "29c8c31c877f9074765bb5a747a34a820b618b6c76b04b12749c391b6d7b4d0d",
+      "source_frame_rgb_sha256": "77256fb63ab0439fdd76c470c48b883569d573f9b67270749a21a12f8a056084",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "e2fc93fd80a687edb6c59659b88b5edcbb2fa15681c46014ea731e3a98cd63cd",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "iron ore",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 32.5000 4.0000 2.7500 -0.0000 15.2163"
+      "source_roi_xyxy": [
+        43,
+        14,
+        80,
+        59
+      ],
+      "source_roi_normalized": [
+        0.4479166666666667,
+        0.14583333333333334,
+        0.8333333333333334,
+        0.6145833333333334
+      ],
+      "center_ray": "iron ore",
+      "nearby_rays": [
+        "stone",
+        "stone",
+        "stone",
+        "stone",
+        "iron ore",
+        "stone",
+        "stone",
+        "stone",
+        "stone"
+      ],
+      "ore_xyz": [
+        217,
+        34,
+        -9
+      ],
+      "source_camera": "/tp @p 219.5000 31.8800 -6.5000 135.0000 -19.4712",
+      "center_ray_distance_blocks": 2.249
     },
     {
       "task_id": "mine_iron_ore",
       "split": "train",
       "role": "positive",
-      "path": "positive_iron_andesite_cave_009.png",
+      "path": "positive_lit_mid_wall_009.png",
       "review_id": "P09",
       "roi": [
         0.0,
@@ -389,45 +537,69 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        17,
-        12,
-        69,
-        64
+      "annotation": "4.2 格 · 亮处侧壁",
+      "sha256": "1df30191f69e0f55badd9bb9ce239d01c7894d5402f4148f323edd0d400de0ec",
+      "world_group": 7433245,
+      "world_seed": 7721681,
+      "source_kind": "MineDojo natural default world; camera in spectator mode; HUD suppressed",
+      "source_capture": "LOGIRONREG2_20261209/world_7721681/capture.json",
+      "source_capture_sha256": "0e85463915aa0b33cf8fb68091066c709ba362608e56eea39eb63ef710a314ab",
+      "source_replay": "LOGIRONREG2_20261209/world_7721681/rgb.npz",
+      "source_sha256": "08e8d94014dd2e7713abf590f83c565c33b0bc959575e5dc18fe99d4978e6e79",
+      "mission_sha256": "e783bb99bde3a1463d4075c2c4899cb5ecb34964c01f9967ece648dc912e1d01",
+      "frame": 0,
+      "biome_id": 3,
+      "camera_position_xyz": [
+        -25.5,
+        55.880001068115234,
+        29.5
       ],
-      "source_roi_normalized": [
-        0.17708333333333334,
-        0.125,
-        0.71875,
-        0.6666666666666666
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见安山岩洞铁矿，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "f6bd97ffbfd877bd0cb1240d05f280d4c76919d4c35459a0a5f367f8ef464ecc",
-      "world_group": 5940593,
-      "world_seed": 7413300,
-      "source_replay": "mine_iron_ore-fixture-7413300.npz",
-      "frame": 10,
-      "source_sha256": "2b03206ce046dc458c360081746c04f4c96410dd2f9d8b1dd98e92f66d86e079",
-      "mission_sha256": "29c8c31c877f9074765bb5a747a34a820b618b6c76b04b12749c391b6d7b4d0d",
+      "source_frame_rgb_sha256": "095719733073bdd50a70b9d29dec1be1cfe8130afad4e0f90b8a1e84ed24e2ea",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "6258cebdbd522450202e8d6e0eb6c82afd04ce45a67dd472ba45eaa07de968ff",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "iron ore",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 33.3200 4.0000 2.1400 23.7908 17.4765"
+      "source_roi_xyxy": [
+        38,
+        36,
+        62,
+        59
+      ],
+      "source_roi_normalized": [
+        0.3958333333333333,
+        0.375,
+        0.6458333333333334,
+        0.6145833333333334
+      ],
+      "center_ray": "iron ore",
+      "nearby_rays": [
+        "lava",
+        "lava",
+        "lava",
+        "stone",
+        "iron ore",
+        "stone",
+        "stone",
+        "stone",
+        "stone"
+      ],
+      "ore_xyz": [
+        -30,
+        57,
+        26
+      ],
+      "source_camera": "/tp @p -25.5000 55.8800 29.5000 126.8699 -0.0000",
+      "center_ray_distance_blocks": 4.167
     },
     {
       "task_id": "mine_iron_ore",
       "split": "train",
       "role": "positive",
-      "path": "positive_iron_stone_cave_010.png",
+      "path": "positive_lit_near_wall_010.png",
       "review_id": "P10",
       "roi": [
         0.0,
@@ -435,45 +607,69 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        22,
-        13,
-        69,
-        62
+      "annotation": "2.9 格 · 亮处矿带",
+      "sha256": "654e64557ccdfa57b092a85d24a35bb0c82a8233d8a3baf6cfee2a1952df7771",
+      "world_group": 7433245,
+      "world_seed": 7721681,
+      "source_kind": "MineDojo natural default world; camera in spectator mode; HUD suppressed",
+      "source_capture": "LOGIRONREG2_20261209/world_7721681/capture.json",
+      "source_capture_sha256": "0e85463915aa0b33cf8fb68091066c709ba362608e56eea39eb63ef710a314ab",
+      "source_replay": "LOGIRONREG2_20261209/world_7721681/rgb.npz",
+      "source_sha256": "08e8d94014dd2e7713abf590f83c565c33b0bc959575e5dc18fe99d4978e6e79",
+      "mission_sha256": "e783bb99bde3a1463d4075c2c4899cb5ecb34964c01f9967ece648dc912e1d01",
+      "frame": 3,
+      "biome_id": 3,
+      "camera_position_xyz": [
+        41.83000183105469,
+        55.880001068115234,
+        7.150000095367432
       ],
-      "source_roi_normalized": [
-        0.22916666666666666,
-        0.13541666666666666,
-        0.71875,
-        0.6458333333333334
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见石洞铁矿，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "b6558dfb3a593a8a7236e34c66da9cb3afaa6581244bdf53df39a0f5aa7c8bf1",
-      "world_group": 2411935,
-      "world_seed": 7413301,
-      "source_replay": "mine_iron_ore-fixture-7413301.npz",
-      "frame": 5,
-      "source_sha256": "43c68d2c7fd81564fd036a79672cb6f8ef692c80ea58b49cd58cacaefa667a9c",
-      "mission_sha256": "bc99050d1c5b15d9c134d1128bbdf47cb9f65c775b9fb397e7802014eacdb87b",
+      "source_frame_rgb_sha256": "60b73ac74fbf716d457b0d2f058bc24bd0fde7c1da6050a1f4a0f4ad53f4982e",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "cb1bdf13b8dda5b9992cf1478e886d31a7ba38b37acfd2e9d0cb4301e227e07f",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 1,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "iron ore",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 15.8000 4.0000 2.4600 -24.4440 0.6774"
+      "source_roi_xyxy": [
+        37,
+        33,
+        60,
+        69
+      ],
+      "source_roi_normalized": [
+        0.3854166666666667,
+        0.34375,
+        0.625,
+        0.71875
+      ],
+      "center_ray": "iron ore",
+      "nearby_rays": [
+        "lava",
+        "lava",
+        "lava",
+        "stone",
+        "iron ore",
+        "stone",
+        "stone",
+        "stone",
+        "stone"
+      ],
+      "ore_xyz": [
+        42,
+        57,
+        10
+      ],
+      "source_camera": "/tp @p 41.8300 55.8800 7.1500 -11.3099 -0.0000",
+      "center_ray_distance_blocks": 2.906
     },
     {
       "task_id": "mine_iron_ore",
       "split": "train",
       "role": "positive",
-      "path": "positive_iron_diorite_cave_011.png",
+      "path": "positive_lit_far_wall_011.png",
       "review_id": "P11",
       "roi": [
         0.0,
@@ -481,45 +677,69 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        19,
-        11,
-        74,
-        63
+      "annotation": "5.7 格 · 亮处岩壁",
+      "sha256": "8c1b4f56dc0ae7bba510799245847863bc8d2d0d45114743665ee11284f5d41a",
+      "world_group": 7433245,
+      "world_seed": 7721681,
+      "source_kind": "MineDojo natural default world; camera in spectator mode; HUD suppressed",
+      "source_capture": "LOGIRONREG2_20261209/world_7721681/capture.json",
+      "source_capture_sha256": "0e85463915aa0b33cf8fb68091066c709ba362608e56eea39eb63ef710a314ab",
+      "source_replay": "LOGIRONREG2_20261209/world_7721681/rgb.npz",
+      "source_sha256": "08e8d94014dd2e7713abf590f83c565c33b0bc959575e5dc18fe99d4978e6e79",
+      "mission_sha256": "e783bb99bde3a1463d4075c2c4899cb5ecb34964c01f9967ece648dc912e1d01",
+      "frame": 4,
+      "biome_id": 3,
+      "camera_position_xyz": [
+        41.279998779296875,
+        55.880001068115234,
+        4.400000095367432
       ],
-      "source_roi_normalized": [
-        0.19791666666666666,
-        0.11458333333333333,
-        0.7708333333333334,
-        0.65625
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见闪长岩洞铁矿，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "dc8090df94863cccad70047be2738fe2ba26b86e8b5b674a9db4344f79fd9bc6",
-      "world_group": 2411935,
-      "world_seed": 7413301,
-      "source_replay": "mine_iron_ore-fixture-7413301.npz",
-      "frame": 8,
-      "source_sha256": "43c68d2c7fd81564fd036a79672cb6f8ef692c80ea58b49cd58cacaefa667a9c",
-      "mission_sha256": "bc99050d1c5b15d9c134d1128bbdf47cb9f65c775b9fb397e7802014eacdb87b",
+      "source_frame_rgb_sha256": "47e1d92f674e860c4c4e6b66205f8d370c466f64f73682812b290df61baff30e",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "092c091332b97fb3646512e0c7b7b40fbbcdf687c57625db3a5fb08f9ff3aaf3",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 1,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "iron ore",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 32.5000 4.0000 2.7500 -0.0000 15.2163"
+      "source_roi_xyxy": [
+        36,
+        35,
+        60,
+        60
+      ],
+      "source_roi_normalized": [
+        0.375,
+        0.3645833333333333,
+        0.625,
+        0.625
+      ],
+      "center_ray": "iron ore",
+      "nearby_rays": [
+        "lava",
+        "lava",
+        "lava",
+        "stone",
+        "iron ore",
+        "stone",
+        "stone",
+        "stone",
+        "stone"
+      ],
+      "ore_xyz": [
+        42,
+        57,
+        10
+      ],
+      "source_camera": "/tp @p 41.2800 55.8800 4.4000 -11.3099 -0.0000",
+      "center_ray_distance_blocks": 5.711
     },
     {
       "task_id": "mine_iron_ore",
       "split": "train",
       "role": "positive",
-      "path": "positive_iron_diorite_cave_012.png",
+      "path": "positive_lit_far_corner_012.png",
       "review_id": "P12",
       "roi": [
         0.0,
@@ -527,45 +747,69 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        15,
-        16,
-        77,
-        65
+      "annotation": "5.6 格 · 亮处岩角",
+      "sha256": "7b71c30788ed6ea22f85d62f38b7b461dc9c9aedb1e802f71872945f8eda3a02",
+      "world_group": 7433245,
+      "world_seed": 7721681,
+      "source_kind": "MineDojo natural default world; camera in spectator mode; HUD suppressed",
+      "source_capture": "LOGIRONREG2_20261209/world_7721681/capture.json",
+      "source_capture_sha256": "0e85463915aa0b33cf8fb68091066c709ba362608e56eea39eb63ef710a314ab",
+      "source_replay": "LOGIRONREG2_20261209/world_7721681/rgb.npz",
+      "source_sha256": "08e8d94014dd2e7713abf590f83c565c33b0bc959575e5dc18fe99d4978e6e79",
+      "mission_sha256": "e783bb99bde3a1463d4075c2c4899cb5ecb34964c01f9967ece648dc912e1d01",
+      "frame": 7,
+      "biome_id": 3,
+      "camera_position_xyz": [
+        -30.15999984741211,
+        56.099998474121094,
+        32.619998931884766
       ],
-      "source_roi_normalized": [
-        0.15625,
-        0.16666666666666666,
-        0.8020833333333334,
-        0.6770833333333334
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见闪长岩洞铁矿，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "3c9d9cb75806c0ea8c8b6ec29ec9ffcf5da2082a23baf400d9c1620a78a4ad40",
-      "world_group": 2411935,
-      "world_seed": 7413301,
-      "source_replay": "mine_iron_ore-fixture-7413301.npz",
-      "frame": 10,
-      "source_sha256": "43c68d2c7fd81564fd036a79672cb6f8ef692c80ea58b49cd58cacaefa667a9c",
-      "mission_sha256": "bc99050d1c5b15d9c134d1128bbdf47cb9f65c775b9fb397e7802014eacdb87b",
+      "source_frame_rgb_sha256": "f894331a4d360cdb3b21b4161a1f579ff63869ee87c1a4ec276d40276b45ca83",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "0e197b6c0c45b813b2e7db7f1a17cbf148a5286f3226b460f34370dd506503e7",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 1,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "iron ore",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 33.3200 4.0000 2.1400 23.7908 17.4765"
+      "source_roi_xyxy": [
+        35,
+        34,
+        60,
+        55
+      ],
+      "source_roi_normalized": [
+        0.3645833333333333,
+        0.3541666666666667,
+        0.625,
+        0.5729166666666666
+      ],
+      "center_ray": "iron ore",
+      "nearby_rays": [
+        "lava",
+        "lava",
+        "lava",
+        "stone",
+        "iron ore",
+        "stone",
+        "stone",
+        "stone",
+        "stone"
+      ],
+      "ore_xyz": [
+        -27,
+        56,
+        37
+      ],
+      "source_camera": "/tp @p -30.1600 56.1000 32.6200 -36.8699 11.3099",
+      "center_ray_distance_blocks": 5.583
     },
     {
       "task_id": "mine_iron_ore",
       "split": "train",
       "role": "negative",
-      "path": "negative_stone_001.png",
+      "path": "negative_andesite_001.png",
       "review_id": "N01",
       "roi": [
         0.0,
@@ -573,39 +817,57 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        22,
-        12,
-        78,
-        65
+      "annotation": "灰色斑纹岩面",
+      "sha256": "c832ff6f3c4b9391aacc03a701f14487c2584f160f0519215e3953d8151b7b27",
+      "world_group": 3475451,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "mine_iron_ore/run_00/videos/episode_004.mp4",
+      "source_video_sha256": "bcae62367575ffa1af73fba28c9d203b03ce73c80562b040610e50a4d5546b6a",
+      "source_trace": "mine_iron_ore/run_00/traces/episode_004.jsonl",
+      "source_episode": 4,
+      "source_episode_seed": 4,
+      "frame": 439,
+      "biome_id": 4,
+      "camera_position_xyz": [
+        129.3019561767578,
+        48.0,
+        247.6999969482422
       ],
-      "source_roi_normalized": [
-        0.22916666666666666,
-        0.125,
-        0.8125,
-        0.6770833333333334
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "石头干扰样本，画面取自独立的无目标取景区。",
-      "sha256": "ca0d0f3cdf48870b7c683cd94646e425b9fa1342db3b171e0736fa34f7150e4e",
-      "world_group": 2411935,
-      "world_seed": 7413301,
-      "source_replay": "mine_iron_ore-fixture-7413301.npz",
-      "frame": 13,
-      "source_sha256": "43c68d2c7fd81564fd036a79672cb6f8ef692c80ea58b49cd58cacaefa667a9c",
-      "mission_sha256": "bc99050d1c5b15d9c134d1128bbdf47cb9f65c775b9fb397e7802014eacdb87b",
+      "source_frame_rgb_sha256": "f100de26c9f30185b2880c2111a8059aaa3d42b1ea1b241f1159494164f166e3",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "d8647840566cd3ab5602cf8f47caf717f07788f9a02c1a101514d1d124699d1c",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 1,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "stone",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p -0.2000 4.0000 42.9600 -18.9390 8.1794"
+      "source_roi_xyxy": [
+        54,
+        8,
+        81,
+        32
+      ],
+      "source_roi_normalized": [
+        0.5625,
+        0.08333333333333333,
+        0.84375,
+        0.3333333333333333
+      ],
+      "distractor_type": "andesite",
+      "source_heatmap": {
+        "path": "mine_iron_ore/run_00/heatmaps/episode_004.npz",
+        "sha256": "3c22d5b99c865dcbba15289118d5e88ce96b96bb25f5da156603b7c5dab69581",
+        "key": "policy_heatmap",
+        "window_xyxy": [
+          40,
+          8,
+          49,
+          17
+        ],
+        "mean_uint8": 244.3951,
+        "frame_max_window_mean_uint8": 244.3951
+      }
     },
     {
       "task_id": "mine_iron_ore",
@@ -619,45 +881,63 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        21,
-        14,
-        69,
-        63
+      "annotation": "粉棕色花岗岩",
+      "sha256": "98b8f952e0a6ca077603e25334f8aebc9550d1419ada07b177ef8451ef129efb",
+      "world_group": 8526496,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "mine_iron_ore/run_00/videos/episode_003.mp4",
+      "source_video_sha256": "686bff479fbbae0c1a4310bf3ee37dffe3ec1dc1f2df826e99a4a49167fa454c",
+      "source_trace": "mine_iron_ore/run_00/traces/episode_003.jsonl",
+      "source_episode": 3,
+      "source_episode_seed": 3,
+      "frame": 1197,
+      "biome_id": 1,
+      "camera_position_xyz": [
+        -198.39866638183594,
+        62.0,
+        243.245849609375
       ],
-      "source_roi_normalized": [
-        0.21875,
-        0.14583333333333334,
-        0.71875,
-        0.65625
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "花岗岩干扰样本，画面取自独立的无目标取景区。",
-      "sha256": "0b920579591e00f45a1ed999a2d65c8d882b90c24d2609e411056c66c0a12b05",
-      "world_group": 5940593,
-      "world_seed": 7413300,
-      "source_replay": "mine_iron_ore-fixture-7413300.npz",
-      "frame": 14,
-      "source_sha256": "2b03206ce046dc458c360081746c04f4c96410dd2f9d8b1dd98e92f66d86e079",
-      "mission_sha256": "29c8c31c877f9074765bb5a747a34a820b618b6c76b04b12749c391b6d7b4d0d",
+      "source_frame_rgb_sha256": "b23087851e18393f597ea39448a81c4d77ff61d056ebdaafa48bd42b5e643022",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "1f8dac330e87e39838c1faf08b95c3cb37aa636259c2df96bc91030c4ddc9e41",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "stone",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 16.5000 4.0000 43.2800 -0.0000 10.2169"
+      "source_roi_xyxy": [
+        24,
+        16,
+        51,
+        37
+      ],
+      "source_roi_normalized": [
+        0.25,
+        0.16666666666666666,
+        0.53125,
+        0.3854166666666667
+      ],
+      "distractor_type": "granite",
+      "source_heatmap": {
+        "path": "mine_iron_ore/run_00/heatmaps/episode_003.npz",
+        "sha256": "a447a4e44326c153cf3972878d5569a0d87c075e52e2317aff945d6f6d77be98",
+        "key": "policy_heatmap",
+        "window_xyxy": [
+          20,
+          14,
+          29,
+          23
+        ],
+        "mean_uint8": 244.0,
+        "frame_max_window_mean_uint8": 244.0
+      }
     },
     {
       "task_id": "mine_iron_ore",
       "split": "train",
       "role": "negative",
-      "path": "negative_coal_ore_003.png",
+      "path": "negative_lava_003.png",
       "review_id": "N03",
       "roi": [
         0.0,
@@ -665,45 +945,63 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        20,
-        12,
-        76,
-        65
+      "annotation": "熔岩橙色纹理",
+      "sha256": "5c971ba812de30fdd3bec3d60f9a4f4b300b6b7992300e7e81bdeec8f82b621c",
+      "world_group": 3475451,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "mine_iron_ore/run_00/videos/episode_004.mp4",
+      "source_video_sha256": "bcae62367575ffa1af73fba28c9d203b03ce73c80562b040610e50a4d5546b6a",
+      "source_trace": "mine_iron_ore/run_00/traces/episode_004.jsonl",
+      "source_episode": 4,
+      "source_episode_seed": 4,
+      "frame": 620,
+      "biome_id": 4,
+      "camera_position_xyz": [
+        128.3000030517578,
+        48.0,
+        247.3944549560547
       ],
-      "source_roi_normalized": [
-        0.20833333333333334,
-        0.125,
-        0.7916666666666666,
-        0.6770833333333334
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "煤矿石干扰样本，画面取自独立的无目标取景区。",
-      "sha256": "08fae88b65ae41acdd65c90552505c60354eb3e5d3b074b44148b766771d6b6c",
-      "world_group": 2411935,
-      "world_seed": 7413301,
-      "source_replay": "mine_iron_ore-fixture-7413301.npz",
-      "frame": 17,
-      "source_sha256": "43c68d2c7fd81564fd036a79672cb6f8ef692c80ea58b49cd58cacaefa667a9c",
-      "mission_sha256": "bc99050d1c5b15d9c134d1128bbdf47cb9f65c775b9fb397e7802014eacdb87b",
+      "source_frame_rgb_sha256": "85591c426c935d4d1463363b1353b5f09700a5a79406e7f53d4c8bec9dfc9753",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "d36980bd0ec9a61b1e09be26dba085e7a40b898a0e333db0eb1d283f6cbdb595",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 1,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "coal ore",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 31.8000 4.0000 42.9600 -18.9390 8.1794"
+      "source_roi_xyxy": [
+        8,
+        40,
+        28,
+        61
+      ],
+      "source_roi_normalized": [
+        0.08333333333333333,
+        0.4166666666666667,
+        0.2916666666666667,
+        0.6354166666666666
+      ],
+      "distractor_type": "lava",
+      "source_heatmap": {
+        "path": "mine_iron_ore/run_00/heatmaps/episode_004.npz",
+        "sha256": "3c22d5b99c865dcbba15289118d5e88ce96b96bb25f5da156603b7c5dab69581",
+        "key": "policy_heatmap",
+        "window_xyxy": [
+          9,
+          31,
+          18,
+          40
+        ],
+        "mean_uint8": 244.0,
+        "frame_max_window_mean_uint8": 244.0
+      }
     },
     {
       "task_id": "mine_iron_ore",
       "split": "train",
       "role": "negative",
-      "path": "negative_gravel_004.png",
+      "path": "negative_coal_ore_004.png",
       "review_id": "N04",
       "roi": [
         0.0,
@@ -711,45 +1009,63 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        22,
-        21,
-        81,
-        65
+      "annotation": "煤矿黑色斑纹",
+      "sha256": "34c557c15ed0d2792c80ea6b5ede7bc1d45d35380e03e5096349ca3d1f4e6380",
+      "world_group": 7434143,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "mine_iron_ore/run_00/videos/episode_015.mp4",
+      "source_video_sha256": "31271758328972d287d403ad958d4001dd1dfd1482c02f4827ae0e40fa0f4390",
+      "source_trace": "mine_iron_ore/run_00/traces/episode_015.jsonl",
+      "source_episode": 15,
+      "source_episode_seed": 15,
+      "frame": 1657,
+      "biome_id": 7,
+      "camera_position_xyz": [
+        -192.6999969482422,
+        58.0,
+        248.3000030517578
       ],
-      "source_roi_normalized": [
-        0.22916666666666666,
-        0.21875,
-        0.84375,
-        0.6770833333333334
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "沙砾干扰样本，画面取自独立的无目标取景区。",
-      "sha256": "ce0a62c41a4f9af6362c6b5a21dde79cfd551a9a4c19d3a6bd66bd1adab31d39",
-      "world_group": 5940593,
-      "world_seed": 7413300,
-      "source_replay": "mine_iron_ore-fixture-7413300.npz",
-      "frame": 19,
-      "source_sha256": "2b03206ce046dc458c360081746c04f4c96410dd2f9d8b1dd98e92f66d86e079",
-      "mission_sha256": "29c8c31c877f9074765bb5a747a34a820b618b6c76b04b12749c391b6d7b4d0d",
+      "source_frame_rgb_sha256": "b4be2cb1c15b5345789947961adbf99375b852e452a66b232111f5f965ce961a",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "2641591bf2a03c1012664d1c6e6a8800cb2fcb73e7523dd8671b32eee532c0c1",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "gravel",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 47.8000 4.0000 42.9600 -18.9390 8.1794"
+      "source_roi_xyxy": [
+        12,
+        23,
+        48,
+        65
+      ],
+      "source_roi_normalized": [
+        0.125,
+        0.23958333333333334,
+        0.5,
+        0.6770833333333334
+      ],
+      "distractor_type": "coal_ore",
+      "source_heatmap": {
+        "path": "mine_iron_ore/run_00/heatmaps/episode_015.npz",
+        "sha256": "a05d7cb1a1c012959b0ac4fc1298ade27f170eaee03ce3bbe2b6dd610fa9bbaf",
+        "key": "policy_heatmap",
+        "window_xyxy": [
+          17,
+          34,
+          26,
+          43
+        ],
+        "mean_uint8": 226.5679,
+        "frame_max_window_mean_uint8": 226.5679
+      }
     },
     {
       "task_id": "mine_iron_ore",
       "split": "train",
       "role": "negative",
-      "path": "negative_andesite_005.png",
+      "path": "negative_pale_stone_005.png",
       "review_id": "N05",
       "roi": [
         0.0,
@@ -757,45 +1073,63 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        18,
-        15,
-        74,
-        61
+      "annotation": "浅色斑纹岩面",
+      "sha256": "6b4b9f21f718ce59a4b287cad547f6294b4bf3bbbeb18b57e023709049451c35",
+      "world_group": 3345921,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "mine_iron_ore/run_00/videos/episode_009.mp4",
+      "source_video_sha256": "478ccab1ca37af9d961e11da2dcf2d71a88bb3856aee437d3b1f93989864b74b",
+      "source_trace": "mine_iron_ore/run_00/traces/episode_009.jsonl",
+      "source_episode": 9,
+      "source_episode_seed": 9,
+      "frame": 70,
+      "biome_id": 0,
+      "camera_position_xyz": [
+        104.67092895507812,
+        58.0,
+        -191.64529418945312
       ],
-      "source_roi_normalized": [
-        0.1875,
-        0.15625,
-        0.7708333333333334,
-        0.6354166666666666
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "安山岩干扰样本，画面取自独立的无目标取景区。",
-      "sha256": "a118cf057de4c704f24ce3589bf18eb2a6e44cabfa91865149de4ca9461c7d20",
-      "world_group": 2411935,
-      "world_seed": 7413301,
-      "source_replay": "mine_iron_ore-fixture-7413301.npz",
-      "frame": 20,
-      "source_sha256": "43c68d2c7fd81564fd036a79672cb6f8ef692c80ea58b49cd58cacaefa667a9c",
-      "mission_sha256": "bc99050d1c5b15d9c134d1128bbdf47cb9f65c775b9fb397e7802014eacdb87b",
+      "source_frame_rgb_sha256": "756910121090c67b4eed73c08b1503aa9fc4ca1118d9443e57a5d8a86c082e58",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "31bada7ab3cacd7c206429608d78478ca5cfdce09ce12718a07a011c361d6c42",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 1,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "stone",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 64.5000 4.0000 43.2800 -0.0000 10.2169"
+      "source_roi_xyxy": [
+        24,
+        1,
+        47,
+        22
+      ],
+      "source_roi_normalized": [
+        0.25,
+        0.010416666666666666,
+        0.4895833333333333,
+        0.22916666666666666
+      ],
+      "distractor_type": "pale_stone",
+      "source_heatmap": {
+        "path": "mine_iron_ore/run_00/heatmaps/episode_009.npz",
+        "sha256": "1162977af3900fc0c537833f50c654503ef9da5ae8828e6d7c6c0e32f8a8defb",
+        "key": "policy_heatmap",
+        "window_xyxy": [
+          19,
+          3,
+          28,
+          12
+        ],
+        "mean_uint8": 232.284,
+        "frame_max_window_mean_uint8": 232.284
+      }
     },
     {
       "task_id": "mine_iron_ore",
       "split": "train",
       "role": "negative",
-      "path": "negative_gold_ore_006.png",
+      "path": "negative_dirt_006.png",
       "review_id": "N06",
       "roi": [
         0.0,
@@ -803,45 +1137,63 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        22,
-        12,
-        76,
-        65
+      "annotation": "泥土边缘",
+      "sha256": "e09062c95630442a60540625b4a09ad9b3f6909c3e22c9aa2fbbc9b611b4036c",
+      "world_group": 14412228,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "mine_iron_ore/run_00/videos/episode_005.mp4",
+      "source_video_sha256": "8ea6a47feffe9ddda8f8e9b1d3f87ac2a928d39900630a751142e6e2461cce48",
+      "source_trace": "mine_iron_ore/run_00/traces/episode_005.jsonl",
+      "source_episode": 5,
+      "source_episode_seed": 5,
+      "frame": 912,
+      "biome_id": 30,
+      "camera_position_xyz": [
+        240.05372619628906,
+        66.0,
+        91.69999694824219
       ],
-      "source_roi_normalized": [
-        0.22916666666666666,
-        0.125,
-        0.7916666666666666,
-        0.6770833333333334
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "金矿石干扰样本，画面取自独立的无目标取景区。",
-      "sha256": "8cece1d09afcb3b2fe7dc739ccdac7f609f8cd41117e078e750503573e5187c6",
-      "world_group": 5940593,
-      "world_seed": 7413300,
-      "source_replay": "mine_iron_ore-fixture-7413300.npz",
-      "frame": 23,
-      "source_sha256": "2b03206ce046dc458c360081746c04f4c96410dd2f9d8b1dd98e92f66d86e079",
-      "mission_sha256": "29c8c31c877f9074765bb5a747a34a820b618b6c76b04b12749c391b6d7b4d0d",
+      "source_frame_rgb_sha256": "10ae6c78f52f9569fdf7f7cd5768db6a4d83a616709591050d55fac9745e8de4",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "77db0393377930dac801f1ff6a64ef97c4a058627931ba912a79e8fe7b3f69cf",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "gold ore",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 79.8000 4.0000 42.9600 -18.9390 8.1794"
+      "source_roi_xyxy": [
+        21,
+        9,
+        44,
+        33
+      ],
+      "source_roi_normalized": [
+        0.21875,
+        0.09375,
+        0.4583333333333333,
+        0.34375
+      ],
+      "distractor_type": "dirt",
+      "source_heatmap": {
+        "path": "mine_iron_ore/run_00/heatmaps/episode_005.npz",
+        "sha256": "3cabf0bf55a5806f9810c01b4e4d075ecf316f473bfaa0be5ab13e96b4ebb457",
+        "key": "policy_heatmap",
+        "window_xyxy": [
+          18,
+          9,
+          27,
+          18
+        ],
+        "mean_uint8": 232.8395,
+        "frame_max_window_mean_uint8": 232.8395
+      }
     },
     {
       "task_id": "mine_iron_ore",
       "split": "train",
       "role": "negative",
-      "path": "negative_diorite_007.png",
+      "path": "negative_stone_edge_007.png",
       "review_id": "N07",
       "roi": [
         0.0,
@@ -849,45 +1201,63 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        25,
-        9,
-        81,
-        62
+      "annotation": "石块与泥土边缘",
+      "sha256": "2a0039172c9edbc5af300d7d113b45a0c0601eeb157859f4137aa23454b584a8",
+      "world_group": 3345921,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "mine_iron_ore/run_00/videos/episode_009.mp4",
+      "source_video_sha256": "478ccab1ca37af9d961e11da2dcf2d71a88bb3856aee437d3b1f93989864b74b",
+      "source_trace": "mine_iron_ore/run_00/traces/episode_009.jsonl",
+      "source_episode": 9,
+      "source_episode_seed": 9,
+      "frame": 1308,
+      "biome_id": 0,
+      "camera_position_xyz": [
+        104.28040313720703,
+        57.20000076293945,
+        -193.4580841064453
       ],
-      "source_roi_normalized": [
-        0.2604166666666667,
-        0.09375,
-        0.84375,
-        0.6458333333333334
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "闪长岩干扰样本，画面取自独立的无目标取景区。",
-      "sha256": "9f43b3733d535fdf0744f77be70fd327cf4b0e25f29b6c68c0de086d644482f1",
-      "world_group": 2411935,
-      "world_seed": 7413301,
-      "source_replay": "mine_iron_ore-fixture-7413301.npz",
-      "frame": 25,
-      "source_sha256": "43c68d2c7fd81564fd036a79672cb6f8ef692c80ea58b49cd58cacaefa667a9c",
-      "mission_sha256": "bc99050d1c5b15d9c134d1128bbdf47cb9f65c775b9fb397e7802014eacdb87b",
+      "source_frame_rgb_sha256": "c4f5b24d7a23db3c04a45ae76f139b291e3a4b7796662a36ea2ee3a2593679ff",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "be9fa685064062c4d43096b02681f0a25bb3ba2582625fc3542a410d33384c0d",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 1,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "stone",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 95.8000 4.0000 42.9600 -18.9390 8.1794"
+      "source_roi_xyxy": [
+        70,
+        20,
+        96,
+        48
+      ],
+      "source_roi_normalized": [
+        0.7291666666666666,
+        0.20833333333333334,
+        1.0,
+        0.5
+      ],
+      "distractor_type": "stone_edge",
+      "source_heatmap": {
+        "path": "mine_iron_ore/run_00/heatmaps/episode_009.npz",
+        "sha256": "1162977af3900fc0c537833f50c654503ef9da5ae8828e6d7c6c0e32f8a8defb",
+        "key": "policy_heatmap",
+        "window_xyxy": [
+          51,
+          19,
+          60,
+          28
+        ],
+        "mean_uint8": 239.1111,
+        "frame_max_window_mean_uint8": 239.1111
+      }
     },
     {
       "task_id": "mine_iron_ore",
       "split": "train",
       "role": "negative",
-      "path": "negative_cobblestone_008.png",
+      "path": "negative_gravel_008.png",
       "review_id": "N08",
       "roi": [
         0.0,
@@ -895,39 +1265,57 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        19,
-        17,
-        75,
-        66
+      "annotation": "细碎灰色纹理",
+      "sha256": "eb71788ef3181bab620ade0ce7b3c6e5d07263f46749cf0eae9e046f89dfba19",
+      "world_group": 14334582,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "mine_iron_ore/run_00/videos/episode_010.mp4",
+      "source_video_sha256": "b59cf8448170df64e5cee1268f3e046c993561405db7777e8ae89bc9ccca7eee",
+      "source_trace": "mine_iron_ore/run_00/traces/episode_010.jsonl",
+      "source_episode": 10,
+      "source_episode_seed": 10,
+      "frame": 715,
+      "biome_id": 32,
+      "camera_position_xyz": [
+        -241.3000030517578,
+        59.0,
+        -48.70000076293945
       ],
-      "source_roi_normalized": [
-        0.19791666666666666,
-        0.17708333333333334,
-        0.78125,
-        0.6875
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "圆石干扰样本，画面取自独立的无目标取景区。",
-      "sha256": "8856244e719bd11abc4e9cdf5014eefa8d63f10452acd12bcc3bcfa624736c5f",
-      "world_group": 5940593,
-      "world_seed": 7413300,
-      "source_replay": "mine_iron_ore-fixture-7413300.npz",
-      "frame": 26,
-      "source_sha256": "2b03206ce046dc458c360081746c04f4c96410dd2f9d8b1dd98e92f66d86e079",
-      "mission_sha256": "29c8c31c877f9074765bb5a747a34a820b618b6c76b04b12749c391b6d7b4d0d",
+      "source_frame_rgb_sha256": "98c7b16d07acb297b26738933815eab115e65bc9c5b2e39438b8ac7697a05f2d",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "e74c51e976d2ca24bc8afdcd6580ffdb481244e15d875478fc3d4805ce4e32ce",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "cobblestone",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 112.5000 4.0000 43.2800 -0.0000 10.2169"
+      "source_roi_xyxy": [
+        23,
+        2,
+        45,
+        24
+      ],
+      "source_roi_normalized": [
+        0.23958333333333334,
+        0.020833333333333332,
+        0.46875,
+        0.25
+      ],
+      "distractor_type": "gravel",
+      "source_heatmap": {
+        "path": "mine_iron_ore/run_00/heatmaps/episode_010.npz",
+        "sha256": "14d608fbc8baac404673134b69a8f3d1ca33981af7519b37e6956b46d405b1c6",
+        "key": "policy_heatmap",
+        "window_xyxy": [
+          18,
+          4,
+          27,
+          13
+        ],
+        "mean_uint8": 235.2716,
+        "frame_max_window_mean_uint8": 235.2716
+      }
     }
   ]
 }

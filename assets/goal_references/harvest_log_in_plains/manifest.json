@@ -1,19 +1,28 @@
 {
   "version": 1,
   "task_id": "harvest_log_in_plains",
+  "bank_revision": "LOGREG3",
   "curation": {
     "protocol": "compact_v1",
     "positive": 12,
     "negative": 8,
     "positive_min_side": 20
   },
-  "bank_revision": "PSCVBANK2",
+  "provenance": {
+    "archive": "project_archive_20261106/author_5tasks_20episodes",
+    "supplementary_worlds": [],
+    "source_partition": "original policy evaluation episodes repurposed for gallery curation",
+    "world_identity": "unique forced-reset episode groups; actual world seeds were not archived",
+    "rgb_pipeline": "HUD-suppressed original RGB panel decoded from H.264, resized to 96x96 with INTER_AREA, then cropped",
+    "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
+    "negative_selection": "rank 9x9 policy heatmap windows and visually verify target-absent RGB crops"
+  },
   "entries": [
     {
       "task_id": "harvest_log_in_plains",
       "split": "train",
       "role": "positive",
-      "path": "positive_oak_001.png",
+      "path": "positive_near_fork_001.png",
       "review_id": "P01",
       "roi": [
         0.0,
@@ -21,45 +30,52 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        31,
-        18,
-        66,
-        64
+      "annotation": "近景 · 仰视分叉树干",
+      "sha256": "606f69d286ffe036f8850c59eb84e754e0ff9617433216a5f3b48fdc04f41180",
+      "world_group": 13581384,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_log_in_plains/run_00/videos/episode_000.mp4",
+      "source_video_sha256": "d8aee19951a3fd8bde999998486eba7fe889bf5a062298765cd5a7b416c0ab37",
+      "source_trace": "harvest_log_in_plains/run_00/traces/episode_000.jsonl",
+      "source_episode": 0,
+      "source_episode_seed": 0,
+      "frame": 288,
+      "biome_id": 1,
+      "camera_position_xyz": [
+        -136.52029418945312,
+        69.0,
+        289.1333312988281
       ],
-      "source_roi_normalized": [
-        0.3229166666666667,
-        0.1875,
-        0.6875,
-        0.6666666666666666
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见橡木，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "fcf83513638b96caee093db75f428d13d2cbaaf3fe1c4d5f47927693fb991b84",
-      "world_group": 5955741,
-      "world_seed": 7413100,
-      "source_replay": "harvest_log_in_plains-fixture-7413100.npz",
-      "frame": 0,
-      "source_sha256": "e0b62a98f7d0b7bce4e6f6340302d8dae631131927cb6093ebf80e23496ae8eb",
-      "mission_sha256": "c0096aff2ec9d2b4953fdcf4860993cdffcf14165816857690c57cb1f939c37a",
+      "source_frame_rgb_sha256": "c9a6b9a302a64bea363e313296163c29ee240062e08638acbb10fc8d17cf0191",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "7d7e167139e5fd2ebcfad0b5dd0e11aeca66e9cab2819390925dd2d0f028f554",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "wood",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 0.5000 4.0000 2.7000 -0.0000 5.2739"
+      "source_roi_xyxy": [
+        12,
+        9,
+        51,
+        61
+      ],
+      "source_roi_normalized": [
+        0.125,
+        0.09375,
+        0.53125,
+        0.6354166666666666
+      ],
+      "biome": "plains",
+      "apparent_scale": "near",
+      "first_success_step": 304
     },
     {
       "task_id": "harvest_log_in_plains",
       "split": "train",
       "role": "positive",
-      "path": "positive_oak_002.png",
+      "path": "positive_near_bark_002.png",
       "review_id": "P02",
       "roi": [
         0.0,
@@ -67,45 +83,52 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        30,
-        23,
-        65,
-        67
+      "annotation": "近景 · 叶片间的树皮",
+      "sha256": "c33d5719fe18d734849062b51a34c96a72d0bf89e0e00e51be357ebdb7136435",
+      "world_group": 15164816,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_log_in_plains/run_00/videos/episode_004.mp4",
+      "source_video_sha256": "5c3c90ea254c221bd8bba0a4ed98873ebbfaddc16265615b370174100277f302",
+      "source_trace": "harvest_log_in_plains/run_00/traces/episode_004.jsonl",
+      "source_episode": 4,
+      "source_episode_seed": 4,
+      "frame": 432,
+      "biome_id": 1,
+      "camera_position_xyz": [
+        -106.16534423828125,
+        71.02442169189453,
+        219.3000030517578
       ],
-      "source_roi_normalized": [
-        0.3125,
-        0.23958333333333334,
-        0.6770833333333334,
-        0.6979166666666666
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见橡木，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "0d24c1bc920567f88998dfe02051ae73afb87ae3517f31bef38946753cbd24cf",
-      "world_group": 5955741,
-      "world_seed": 7413100,
-      "source_replay": "harvest_log_in_plains-fixture-7413100.npz",
-      "frame": 1,
-      "source_sha256": "e0b62a98f7d0b7bce4e6f6340302d8dae631131927cb6093ebf80e23496ae8eb",
-      "mission_sha256": "c0096aff2ec9d2b4953fdcf4860993cdffcf14165816857690c57cb1f939c37a",
+      "source_frame_rgb_sha256": "8a8e47e72d1a42c98d5bf0e52f33ca4cb56cd4161dcd61e95e3be8fc6eac8ace",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "9802460384a8d66cdcf2346a9db6c5c77bfefdf845bcdee726aab29cdd2389db",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "wood",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p -0.2500 4.0000 2.3500 -24.4440 -4.1026"
+      "source_roi_xyxy": [
+        36,
+        0,
+        64,
+        35
+      ],
+      "source_roi_normalized": [
+        0.375,
+        0.0,
+        0.6666666666666666,
+        0.3645833333333333
+      ],
+      "biome": "plains",
+      "apparent_scale": "near",
+      "first_success_step": 448
     },
     {
       "task_id": "harvest_log_in_plains",
       "split": "train",
       "role": "positive",
-      "path": "positive_oak_003.png",
+      "path": "positive_near_occlusion_003.png",
       "review_id": "P03",
       "roi": [
         0.0,
@@ -113,45 +136,52 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        23,
-        27,
-        76,
-        66
+      "annotation": "近景 · 局部叶片遮挡",
+      "sha256": "b9281f7ac4bb6dc8da816b7e460e961f10e9c50b738c699fb43fd015fd94c344",
+      "world_group": 16687088,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_log_in_plains/run_00/videos/episode_007.mp4",
+      "source_video_sha256": "1bf30f6bb26101dcc3e63e73e5a0c67d594fc7c46304a7578f29df1cd2d12422",
+      "source_trace": "harvest_log_in_plains/run_00/traces/episode_007.jsonl",
+      "source_episode": 7,
+      "source_episode_seed": 7,
+      "frame": 255,
+      "biome_id": 1,
+      "camera_position_xyz": [
+        55.92758560180664,
+        73.0,
+        274.0779724121094
       ],
-      "source_roi_normalized": [
-        0.23958333333333334,
-        0.28125,
-        0.7916666666666666,
-        0.6875
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见橡木，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "ba388d87021518a1e6a988c1cae7fd26e663af0c9696f494fe14b9cc48d2d58d",
-      "world_group": 5955741,
-      "world_seed": 7413100,
-      "source_replay": "harvest_log_in_plains-fixture-7413100.npz",
-      "frame": 2,
-      "source_sha256": "e0b62a98f7d0b7bce4e6f6340302d8dae631131927cb6093ebf80e23496ae8eb",
-      "mission_sha256": "c0096aff2ec9d2b4953fdcf4860993cdffcf14165816857690c57cb1f939c37a",
+      "source_frame_rgb_sha256": "252faec6803c74a2ee07cff5904c0222c347d10265787c829905f012c5ed9830",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "aaf7835dffa3b475d97f5134c0bc9b16456f3a03d00f0bc42be045782f0da22b",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "wood",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 1.3500 4.0000 1.7500 20.6955 -8.9780"
+      "source_roi_xyxy": [
+        31,
+        21,
+        64,
+        65
+      ],
+      "source_roi_normalized": [
+        0.3229166666666667,
+        0.21875,
+        0.6666666666666666,
+        0.6770833333333334
+      ],
+      "biome": "plains",
+      "apparent_scale": "near",
+      "first_success_step": 271
     },
     {
       "task_id": "harvest_log_in_plains",
       "split": "train",
       "role": "positive",
-      "path": "positive_oak_004.png",
+      "path": "positive_near_oblique_004.png",
       "review_id": "P04",
       "roi": [
         0.0,
@@ -159,45 +189,52 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        29,
-        8,
-        66,
-        64
+      "annotation": "近景 · 斜角树皮",
+      "sha256": "601476ccffd6df8522445d669198e08751370c178d3b50b70bca16ca3e8d862d",
+      "world_group": 6635756,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_log_in_plains/run_00/videos/episode_011.mp4",
+      "source_video_sha256": "896c21f4d3243c00e7135ac2a1d0d97be8402d7d1bb135b96f6f7d77449fbb8c",
+      "source_trace": "harvest_log_in_plains/run_00/traces/episode_011.jsonl",
+      "source_episode": 11,
+      "source_episode_seed": 11,
+      "frame": 165,
+      "biome_id": 1,
+      "camera_position_xyz": [
+        -156.3000030517578,
+        73.19999694824219,
+        257.16058349609375
       ],
-      "source_roi_normalized": [
-        0.3020833333333333,
-        0.08333333333333333,
-        0.6875,
-        0.6666666666666666
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见橡木，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "08f0b0641b3b0c78e37a06eeb2eb6d66bdf056823d99d02edb74124347eb4cc9",
-      "world_group": 5955741,
-      "world_seed": 7413100,
-      "source_replay": "harvest_log_in_plains-fixture-7413100.npz",
-      "frame": 4,
-      "source_sha256": "e0b62a98f7d0b7bce4e6f6340302d8dae631131927cb6093ebf80e23496ae8eb",
-      "mission_sha256": "c0096aff2ec9d2b4953fdcf4860993cdffcf14165816857690c57cb1f939c37a",
+      "source_frame_rgb_sha256": "047d7f043b40a7cc29b1bd03d0f0c3d8ac6e8666a5df572ebeedfd7f318d25de",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "d1ff193409b42cea902631b144d8b48095caf5271966d845f352553773927c4a",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "wood",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 16.5000 4.0000 2.7000 -0.0000 5.2739"
+      "source_roi_xyxy": [
+        5,
+        9,
+        63,
+        65
+      ],
+      "source_roi_normalized": [
+        0.052083333333333336,
+        0.09375,
+        0.65625,
+        0.6770833333333334
+      ],
+      "biome": "plains",
+      "apparent_scale": "near",
+      "first_success_step": 173
     },
     {
       "task_id": "harvest_log_in_plains",
       "split": "train",
       "role": "positive",
-      "path": "positive_oak_005.png",
+      "path": "positive_mid_crown_005.png",
       "review_id": "P05",
       "roi": [
         0.0,
@@ -205,45 +242,52 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        33,
-        18,
-        62,
-        62
+      "annotation": "中景 · 树冠下的树干",
+      "sha256": "f9affeb1dce726a0ec0df2ffe891f4fb83259e6a823c91f28b0a18a29bc93c02",
+      "world_group": 1135183,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_log_in_plains/run_00/videos/episode_002.mp4",
+      "source_video_sha256": "c6ca4e9c68d792e5c48266292fddb9d88e80399cca3e3f31313fed32c3ceeedc",
+      "source_trace": "harvest_log_in_plains/run_00/traces/episode_002.jsonl",
+      "source_episode": 2,
+      "source_episode_seed": 2,
+      "frame": 44,
+      "biome_id": 1,
+      "camera_position_xyz": [
+        176.09890747070312,
+        69.16610717773438,
+        206.09561157226562
       ],
-      "source_roi_normalized": [
-        0.34375,
-        0.1875,
-        0.6458333333333334,
-        0.6458333333333334
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见橡木，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "6257cd571874eb4c3f71f65e234f223a6a5462f5f2f79ac3fca0506bb325241b",
-      "world_group": 5955741,
-      "world_seed": 7413100,
-      "source_replay": "harvest_log_in_plains-fixture-7413100.npz",
-      "frame": 5,
-      "source_sha256": "e0b62a98f7d0b7bce4e6f6340302d8dae631131927cb6093ebf80e23496ae8eb",
-      "mission_sha256": "c0096aff2ec9d2b4953fdcf4860993cdffcf14165816857690c57cb1f939c37a",
+      "source_frame_rgb_sha256": "291b4bbd1bfbbc225ef07db9141e422fd6aa3bebb19c31eeffe217b86ea9de9c",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "3508e2f7cedb180c3a4fd53a0c05cc7c935f7fffe886b6fab9858f4b21fae69f",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "wood",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 15.7500 4.0000 2.3500 -24.4440 -4.1026"
+      "source_roi_xyxy": [
+        32,
+        35,
+        61,
+        70
+      ],
+      "source_roi_normalized": [
+        0.3333333333333333,
+        0.3645833333333333,
+        0.6354166666666666,
+        0.7291666666666666
+      ],
+      "biome": "plains",
+      "apparent_scale": "mid",
+      "first_success_step": 82
     },
     {
       "task_id": "harvest_log_in_plains",
       "split": "train",
       "role": "positive",
-      "path": "positive_oak_006.png",
+      "path": "positive_mid_canopy_006.png",
       "review_id": "P06",
       "roi": [
         0.0,
@@ -251,45 +295,52 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        13,
-        2,
-        83,
-        73
+      "annotation": "中景 · 斜侧树干",
+      "sha256": "98db8358c77f2794a69f56fdcee4e8b1ca44706d2ff2aa810a3fa76cab619747",
+      "world_group": 11888321,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_log_in_plains/run_00/videos/episode_006.mp4",
+      "source_video_sha256": "9979e86d8fc11368b3a63cd991f2b42deffd67324b0a65db3d37b7e028d25086",
+      "source_trace": "harvest_log_in_plains/run_00/traces/episode_006.jsonl",
+      "source_episode": 6,
+      "source_episode_seed": 6,
+      "frame": 165,
+      "biome_id": 1,
+      "camera_position_xyz": [
+        114.76864624023438,
+        70.79673767089844,
+        258.5097961425781
       ],
-      "source_roi_normalized": [
-        0.13541666666666666,
-        0.020833333333333332,
-        0.8645833333333334,
-        0.7604166666666666
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见橡木，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "85ed978be23f5308c2ad29114c790c66705fed3d2de73aaa9502cbdc84b3dac2",
-      "world_group": 5955741,
-      "world_seed": 7413100,
-      "source_replay": "harvest_log_in_plains-fixture-7413100.npz",
-      "frame": 7,
-      "source_sha256": "e0b62a98f7d0b7bce4e6f6340302d8dae631131927cb6093ebf80e23496ae8eb",
-      "mission_sha256": "c0096aff2ec9d2b4953fdcf4860993cdffcf14165816857690c57cb1f939c37a",
+      "source_frame_rgb_sha256": "05c3f73e0009d9b35a5c5c65630dad38439ea7921ccefe99219c9339ebe90453",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "8d8df99c755c9a65555422d88a4e8cbabe9bc78324b9977327144ca08cd60f01",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "wood",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 16.8000 4.0000 -0.1000 4.1849 -8.0306"
+      "source_roi_xyxy": [
+        37,
+        27,
+        65,
+        73
+      ],
+      "source_roi_normalized": [
+        0.3854166666666667,
+        0.28125,
+        0.6770833333333334,
+        0.7604166666666666
+      ],
+      "biome": "plains",
+      "apparent_scale": "mid",
+      "first_success_step": 249
     },
     {
       "task_id": "harvest_log_in_plains",
       "split": "train",
       "role": "positive",
-      "path": "positive_oak_007.png",
+      "path": "positive_mid_trunk_007.png",
       "review_id": "P07",
       "roi": [
         0.0,
@@ -297,45 +348,52 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        27,
-        8,
-        68,
-        62
+      "annotation": "中景 · 直立树干",
+      "sha256": "011c3e00e9b345aa0985b22bb0a2a521b3d47ee432324b10a840d9c8664694b1",
+      "world_group": 7502212,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_log_in_plains/run_00/videos/episode_010.mp4",
+      "source_video_sha256": "eeb45e439c556bc0c4f6ea498538fc1edad8b914fad63408ce0bad85f06245ef",
+      "source_trace": "harvest_log_in_plains/run_00/traces/episode_010.jsonl",
+      "source_episode": 10,
+      "source_episode_seed": 10,
+      "frame": 103,
+      "biome_id": 1,
+      "camera_position_xyz": [
+        -39.820838928222656,
+        71.1767578125,
+        229.3967742919922
       ],
-      "source_roi_normalized": [
-        0.28125,
-        0.08333333333333333,
-        0.7083333333333334,
-        0.6458333333333334
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见橡木，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "8318865f48bd9fbe8cb249d28103f2ac5cfcd917ad3326efc0676e7c70390c74",
-      "world_group": 5955741,
-      "world_seed": 7413100,
-      "source_replay": "harvest_log_in_plains-fixture-7413100.npz",
-      "frame": 8,
-      "source_sha256": "e0b62a98f7d0b7bce4e6f6340302d8dae631131927cb6093ebf80e23496ae8eb",
-      "mission_sha256": "c0096aff2ec9d2b4953fdcf4860993cdffcf14165816857690c57cb1f939c37a",
+      "source_frame_rgb_sha256": "8b17243d0f883a3008b4ac5f4255e83744732709368a827795ae69501e5d3263",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "9cab30049067b2c6a884bab17d59b76647613e916fe72ad4cc91e6354365ccab",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "wood",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 32.5000 4.0000 2.7000 -0.0000 5.2739"
+      "source_roi_xyxy": [
+        32,
+        34,
+        60,
+        71
+      ],
+      "source_roi_normalized": [
+        0.3333333333333333,
+        0.3541666666666667,
+        0.625,
+        0.7395833333333334
+      ],
+      "biome": "plains",
+      "apparent_scale": "mid",
+      "first_success_step": 156
     },
     {
       "task_id": "harvest_log_in_plains",
       "split": "train",
       "role": "positive",
-      "path": "positive_oak_008.png",
+      "path": "positive_mid_backlit_008.png",
       "review_id": "P08",
       "roi": [
         0.0,
@@ -343,45 +401,52 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        18,
-        15,
-        72,
-        71
+      "annotation": "中景 · 背光树干",
+      "sha256": "565ed66ae1dbedcf64c0ca4a1b1010d71e2a7290d229d67001f5e1dfb014d08e",
+      "world_group": 12666091,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_log_in_plains/run_00/videos/episode_013.mp4",
+      "source_video_sha256": "8ec43a9efac00ae4babba9f63f1fad7cfcad0f1cca63b5f67d48f8b3e50135f5",
+      "source_trace": "harvest_log_in_plains/run_00/traces/episode_013.jsonl",
+      "source_episode": 13,
+      "source_episode_seed": 13,
+      "frame": 97,
+      "biome_id": 1,
+      "camera_position_xyz": [
+        -71.09480285644531,
+        69.24918365478516,
+        240.9940948486328
       ],
-      "source_roi_normalized": [
-        0.1875,
-        0.15625,
-        0.75,
-        0.7395833333333334
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见橡木，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "78f723df0fd32e8d49d19465be386679186df436d009bee8f4eff7b5b5bea1b6",
-      "world_group": 5955741,
-      "world_seed": 7413100,
-      "source_replay": "harvest_log_in_plains-fixture-7413100.npz",
-      "frame": 10,
-      "source_sha256": "e0b62a98f7d0b7bce4e6f6340302d8dae631131927cb6093ebf80e23496ae8eb",
-      "mission_sha256": "c0096aff2ec9d2b4953fdcf4860993cdffcf14165816857690c57cb1f939c37a",
+      "source_frame_rgb_sha256": "17e960bee69a9ce81f5e7718061afe31bf76a7f40e7b02be0a3020d2b84047bf",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "e6b6a9223f7506b3269575bc0cb6321053d2840615806ef1a6a9ea32f05c8d3d",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "wood",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 33.3500 4.0000 1.7500 20.6955 -8.9780"
+      "source_roi_xyxy": [
+        29,
+        25,
+        60,
+        69
+      ],
+      "source_roi_normalized": [
+        0.3020833333333333,
+        0.2604166666666667,
+        0.625,
+        0.71875
+      ],
+      "biome": "plains",
+      "apparent_scale": "mid",
+      "first_success_step": 213
     },
     {
       "task_id": "harvest_log_in_plains",
       "split": "train",
       "role": "positive",
-      "path": "positive_oak_009.png",
+      "path": "positive_far_backlit_009.png",
       "review_id": "P09",
       "roi": [
         0.0,
@@ -389,45 +454,52 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        30,
-        7,
-        65,
-        63
+      "annotation": "远景 · 逆光下的树干",
+      "sha256": "a1f8fd02274f5b21babc8a039f161d200b46e4a1fd56de944397c649683dafe9",
+      "world_group": 4845164,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_log_in_plains/run_00/videos/episode_001.mp4",
+      "source_video_sha256": "085267d0d6b9a722518afbd3b6be1c31c00506a69aeb828acb5e2e650994b0a7",
+      "source_trace": "harvest_log_in_plains/run_00/traces/episode_001.jsonl",
+      "source_episode": 1,
+      "source_episode_seed": 1,
+      "frame": 22,
+      "biome_id": 1,
+      "camera_position_xyz": [
+        208.81222534179688,
+        70.0,
+        187.2015380859375
       ],
-      "source_roi_normalized": [
-        0.3125,
-        0.07291666666666667,
-        0.6770833333333334,
-        0.65625
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见橡木，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "2e0d4be62634b44487d3617d887fcdb284ba94b54071fdbb9756a38a9813a19a",
-      "world_group": 1881940,
-      "world_seed": 7413101,
-      "source_replay": "harvest_log_in_plains-fixture-7413101.npz",
-      "frame": 0,
-      "source_sha256": "3cdf308e4111013292801fc2947ab9923f3c2e4241c588684baa74686694972c",
-      "mission_sha256": "93c72808065da2fb4da661b16d5b44ad758b0fad185fccf78ba3750308b787e0",
+      "source_frame_rgb_sha256": "bf9ae5a1c4a580a94e013ac18604d1a16b65fad2eac0c8cc13cd03d5c2fab829",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "cd29afddb2bdaf84ca457eb0d2a1f2484278668b4664dfe52123c240b800289a",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 1,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "wood",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 0.5000 4.0000 2.7000 -0.0000 5.2739"
+      "source_roi_xyxy": [
+        10,
+        26,
+        34,
+        59
+      ],
+      "source_roi_normalized": [
+        0.10416666666666667,
+        0.2708333333333333,
+        0.3541666666666667,
+        0.6145833333333334
+      ],
+      "biome": "plains",
+      "apparent_scale": "far",
+      "first_success_step": 204
     },
     {
       "task_id": "harvest_log_in_plains",
       "split": "train",
       "role": "positive",
-      "path": "positive_oak_010.png",
+      "path": "positive_far_open_010.png",
       "review_id": "P10",
       "roi": [
         0.0,
@@ -435,45 +507,52 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        22,
-        12,
-        77,
-        63
+      "annotation": "远景 · 草地上的树干",
+      "sha256": "186b1702a0587e34e98eccdb6b478fb38e8f88b28fc6d94a3369fa71a107100c",
+      "world_group": 3423520,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_log_in_plains/run_00/videos/episode_005.mp4",
+      "source_video_sha256": "df6f5154f5fc77bf9c9efd40e2b961c2cbc185ea0d6ba22ec0b78b8c3b7679ee",
+      "source_trace": "harvest_log_in_plains/run_00/traces/episode_005.jsonl",
+      "source_episode": 5,
+      "source_episode_seed": 5,
+      "frame": 95,
+      "biome_id": 1,
+      "camera_position_xyz": [
+        122.08417510986328,
+        70.0,
+        262.5071105957031
       ],
-      "source_roi_normalized": [
-        0.22916666666666666,
-        0.125,
-        0.8020833333333334,
-        0.65625
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见橡木，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "741269451d51f5a0ca366b5e8291875ccfd3e53328d4834ed8f9896786f30236",
-      "world_group": 1881940,
-      "world_seed": 7413101,
-      "source_replay": "harvest_log_in_plains-fixture-7413101.npz",
-      "frame": 2,
-      "source_sha256": "3cdf308e4111013292801fc2947ab9923f3c2e4241c588684baa74686694972c",
-      "mission_sha256": "93c72808065da2fb4da661b16d5b44ad758b0fad185fccf78ba3750308b787e0",
+      "source_frame_rgb_sha256": "c78d42cb5a0d43c286f4483f116cbc3407e07f1a71afd755e566ad451c69d977",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "cba03401871e66d246551daa099f6d63d50b5f738df1edd4623f06c7c4b5054e",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 1,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "wood",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 1.3500 4.0000 1.7500 20.6955 -8.9780"
+      "source_roi_xyxy": [
+        35,
+        18,
+        66,
+        60
+      ],
+      "source_roi_normalized": [
+        0.3645833333333333,
+        0.1875,
+        0.6875,
+        0.625
+      ],
+      "biome": "plains",
+      "apparent_scale": "far",
+      "first_success_step": 195
     },
     {
       "task_id": "harvest_log_in_plains",
       "split": "train",
       "role": "positive",
-      "path": "positive_oak_011.png",
+      "path": "positive_far_slope_011.png",
       "review_id": "P11",
       "roi": [
         0.0,
@@ -481,45 +560,52 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        28,
-        17,
-        69,
-        70
+      "annotation": "远景 · 坡道旁的树干",
+      "sha256": "76718d99fb1ef27906bed0b8f20601f7cc9370d9faa60bc57635d6bb0abf0d41",
+      "world_group": 3927491,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_log_in_plains/run_00/videos/episode_008.mp4",
+      "source_video_sha256": "449a5d3bd778bd282f5df0bbcdff33f8131f8782af39067192acaaa74a5a35cb",
+      "source_trace": "harvest_log_in_plains/run_00/traces/episode_008.jsonl",
+      "source_episode": 8,
+      "source_episode_seed": 8,
+      "frame": 41,
+      "biome_id": 1,
+      "camera_position_xyz": [
+        127.93755340576172,
+        70.41999816894531,
+        252.72789001464844
       ],
-      "source_roi_normalized": [
-        0.2916666666666667,
-        0.17708333333333334,
-        0.71875,
-        0.7291666666666666
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见橡木，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "5351272807c76d23613aeabb4fc54a8575589a3a386256a2787a9681f0fba60a",
-      "world_group": 1881940,
-      "world_seed": 7413101,
-      "source_replay": "harvest_log_in_plains-fixture-7413101.npz",
-      "frame": 5,
-      "source_sha256": "3cdf308e4111013292801fc2947ab9923f3c2e4241c588684baa74686694972c",
-      "mission_sha256": "93c72808065da2fb4da661b16d5b44ad758b0fad185fccf78ba3750308b787e0",
+      "source_frame_rgb_sha256": "42a7c63872ab8283c31a512dc934047c646b768eed7c245d911d37c3d0dab020",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "0215904a111b21bade5ae9a2a725d9d787ead898c14c2bf1d8b3f0bffeec708d",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 1,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "wood",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 15.7500 4.0000 2.3500 -24.4440 -4.1026"
+      "source_roi_xyxy": [
+        45,
+        31,
+        72,
+        65
+      ],
+      "source_roi_normalized": [
+        0.46875,
+        0.3229166666666667,
+        0.75,
+        0.6770833333333334
+      ],
+      "biome": "plains",
+      "apparent_scale": "far",
+      "first_success_step": 202
     },
     {
       "task_id": "harvest_log_in_plains",
       "split": "train",
       "role": "positive",
-      "path": "positive_oak_012.png",
+      "path": "positive_far_base_012.png",
       "review_id": "P12",
       "roi": [
         0.0,
@@ -527,45 +613,52 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        20,
-        17,
-        73,
-        64
+      "annotation": "远景 · 冠下露出树干",
+      "sha256": "4b5278623c6bfa0db74845cadc2cbd37a35e7d5e5f4b3608be32309995157f6d",
+      "world_group": 6199190,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_log_in_plains/run_00/videos/episode_019.mp4",
+      "source_video_sha256": "9c470ca8d0f6d22866cd16b794f80d6d8c3d07098b66c875e6c5ea469a0a5e8a",
+      "source_trace": "harvest_log_in_plains/run_00/traces/episode_019.jsonl",
+      "source_episode": 19,
+      "source_episode_seed": 19,
+      "frame": 179,
+      "biome_id": 1,
+      "camera_position_xyz": [
+        21.613414764404297,
+        65.00133514404297,
+        262.6883850097656
       ],
-      "source_roi_normalized": [
-        0.20833333333333334,
-        0.17708333333333334,
-        0.7604166666666666,
-        0.6666666666666666
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见橡木，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "a5ffeec320c22081149717648d2fab42ee2c0b1be91fe7f1ac06826a080c3bbf",
-      "world_group": 1881940,
-      "world_seed": 7413101,
-      "source_replay": "harvest_log_in_plains-fixture-7413101.npz",
-      "frame": 10,
-      "source_sha256": "3cdf308e4111013292801fc2947ab9923f3c2e4241c588684baa74686694972c",
-      "mission_sha256": "93c72808065da2fb4da661b16d5b44ad758b0fad185fccf78ba3750308b787e0",
+      "source_frame_rgb_sha256": "cd9ea2b2769c97b9a5c576fa97b5f23fae34b7436f4a3f4e0b19aeada06974a6",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "8e70f1b0a6b00a3bdae50fcf927e2adab63912881f2c8508d861a9fdda04a390",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 1,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "wood",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 33.3500 4.0000 1.7500 20.6955 -8.9780"
+      "source_roi_xyxy": [
+        43,
+        33,
+        66,
+        65
+      ],
+      "source_roi_normalized": [
+        0.4479166666666667,
+        0.34375,
+        0.6875,
+        0.6770833333333334
+      ],
+      "biome": "plains",
+      "apparent_scale": "far",
+      "first_success_step": 347
     },
     {
       "task_id": "harvest_log_in_plains",
       "split": "train",
       "role": "negative",
-      "path": "negative_meadow_001.png",
+      "path": "negative_dense_canopy_001.png",
       "review_id": "N01",
       "roi": [
         0.0,
@@ -573,45 +666,63 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        12,
-        22,
-        84,
-        62
+      "annotation": "密集叶片",
+      "sha256": "9ee8687c7a0faec8f21c48d0732657742414303360dba88ca5ee8d633d7844c4",
+      "world_group": 11888321,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_log_in_plains/run_00/videos/episode_006.mp4",
+      "source_video_sha256": "9979e86d8fc11368b3a63cd991f2b42deffd67324b0a65db3d37b7e028d25086",
+      "source_trace": "harvest_log_in_plains/run_00/traces/episode_006.jsonl",
+      "source_episode": 6,
+      "source_episode_seed": 6,
+      "frame": 194,
+      "biome_id": 1,
+      "camera_position_xyz": [
+        109.06838989257812,
+        67.79673767089844,
+        258.34039306640625
       ],
-      "source_roi_normalized": [
-        0.125,
-        0.22916666666666666,
-        0.875,
-        0.6458333333333334
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "草原草丛干扰样本，画面取自独立的无目标取景区。",
-      "sha256": "86a68d2ade967b350d1565d6909171468fc194d952ed9ce32bed0b0e72c8f334",
-      "world_group": 13256350,
-      "world_seed": 7414100,
-      "source_replay": "harvest_log_in_plains-fixture-7414100.npz",
-      "frame": 0,
-      "source_sha256": "911f49396075773a9c73dc1b878b14e107e46f96596051652dab481dd09a366a",
-      "mission_sha256": "bb00e964eac93392974cfacc939b784856e6f390b81145d798bcfa32925c7b16",
+      "source_frame_rgb_sha256": "c5864d37cd66a0ac37aecf93c5a6239cce5303115f6829023f95130373d29064",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "46805f2b8f8ac243cc43ceb250563db85cf8ab3f3a36bba8a21beaceb2b2e56d",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": "green_0",
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "grass",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 0.5000 4.0000 43.2800 -0.0000 29.7449"
+      "source_roi_xyxy": [
+        0,
+        0,
+        24,
+        22
+      ],
+      "source_roi_normalized": [
+        0.0,
+        0.0,
+        0.25,
+        0.22916666666666666
+      ],
+      "distractor_type": "dense_canopy",
+      "source_heatmap": {
+        "path": "harvest_log_in_plains/run_00/heatmaps/episode_006.npz",
+        "sha256": "cf84d12bc0d99bc9e92ff8368028650693be07048556887da9e25c5d0896a8eb",
+        "key": "policy_heatmap",
+        "window_xyxy": [
+          0,
+          0,
+          9,
+          9
+        ],
+        "mean_uint8": 231.8765,
+        "frame_max_window_mean_uint8": 231.8765
+      }
     },
     {
       "task_id": "harvest_log_in_plains",
       "split": "train",
       "role": "negative",
-      "path": "negative_tall_grass_002.png",
+      "path": "negative_close_leaves_002.png",
       "review_id": "N02",
       "roi": [
         0.0,
@@ -619,45 +730,63 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        19,
-        28,
-        73,
-        68
+      "annotation": "近景叶簇",
+      "sha256": "6d5548dadb1cbbfbfec28b56d3000ea8302019f0f7dd735cef02e0bbb0fc2ed8",
+      "world_group": 15365402,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_log_in_plains/run_00/videos/episode_009.mp4",
+      "source_video_sha256": "a434f1add63dc81b46eb807a4219bc590dacd7ce24c74b766656c93ec91f69da",
+      "source_trace": "harvest_log_in_plains/run_00/traces/episode_009.jsonl",
+      "source_episode": 9,
+      "source_episode_seed": 9,
+      "frame": 450,
+      "biome_id": 1,
+      "camera_position_xyz": [
+        77.37705993652344,
+        75.41999816894531,
+        292.790771484375
       ],
-      "source_roi_normalized": [
-        0.19791666666666666,
-        0.2916666666666667,
-        0.7604166666666666,
-        0.7083333333333334
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "高草干扰样本，画面取自独立的无目标取景区。",
-      "sha256": "6af0ed14c5ebd3f2632d153d06342b01ff316fd31e4fb0ca2b588682678b14ae",
-      "world_group": 13256350,
-      "world_seed": 7414100,
-      "source_replay": "harvest_log_in_plains-fixture-7414100.npz",
-      "frame": 3,
-      "source_sha256": "911f49396075773a9c73dc1b878b14e107e46f96596051652dab481dd09a366a",
-      "mission_sha256": "bb00e964eac93392974cfacc939b784856e6f390b81145d798bcfa32925c7b16",
+      "source_frame_rgb_sha256": "7e26aad54a00139205d25d6d0296184debd41b52bb71744e9b5fa2c412f6a519",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "800215648c324d05efdd2d2f2eccd1f4b3068a8e652ca555df377ac15138555b",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": "green_0",
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "grass",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 15.8000 4.0000 42.9600 -13.8462 26.2114"
+      "source_roi_xyxy": [
+        0,
+        27,
+        22,
+        56
+      ],
+      "source_roi_normalized": [
+        0.0,
+        0.28125,
+        0.22916666666666666,
+        0.5833333333333334
+      ],
+      "distractor_type": "close_leaves",
+      "source_heatmap": {
+        "path": "harvest_log_in_plains/run_00/heatmaps/episode_009.npz",
+        "sha256": "e752752d99267edae5474d7bba1eb97c8eb0b0bdfff2a80cab3fb5c0525794b1",
+        "key": "policy_heatmap",
+        "window_xyxy": [
+          0,
+          25,
+          9,
+          34
+        ],
+        "mean_uint8": 231.0247,
+        "frame_max_window_mean_uint8": 231.0247
+      }
     },
     {
       "task_id": "harvest_log_in_plains",
       "split": "train",
       "role": "negative",
-      "path": "negative_grass_edge_003.png",
+      "path": "negative_shaded_leaves_003.png",
       "review_id": "N03",
       "roi": [
         0.0,
@@ -665,45 +794,63 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        15,
-        22,
-        83,
-        69
+      "annotation": "背光叶片",
+      "sha256": "8297471d4de3b41331237a3bf8337561122cbf81c47d455e793fd03823c2eca9",
+      "world_group": 6199190,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_log_in_plains/run_00/videos/episode_019.mp4",
+      "source_video_sha256": "9c470ca8d0f6d22866cd16b794f80d6d8c3d07098b66c875e6c5ea469a0a5e8a",
+      "source_trace": "harvest_log_in_plains/run_00/traces/episode_019.jsonl",
+      "source_episode": 19,
+      "source_episode_seed": 19,
+      "frame": 300,
+      "biome_id": 1,
+      "camera_position_xyz": [
+        1.2241103649139404,
+        63.75320053100586,
+        274.18701171875
       ],
-      "source_roi_normalized": [
-        0.15625,
-        0.22916666666666666,
-        0.8645833333333334,
-        0.71875
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "草地坡缘干扰样本，画面取自独立的无目标取景区。",
-      "sha256": "66c555a807ae7f7faba4a2d482101950614a59ebe70bea5ec7745a03053614e6",
-      "world_group": 1881940,
-      "world_seed": 7413101,
-      "source_replay": "harvest_log_in_plains-fixture-7413101.npz",
-      "frame": 17,
-      "source_sha256": "3cdf308e4111013292801fc2947ab9923f3c2e4241c588684baa74686694972c",
-      "mission_sha256": "93c72808065da2fb4da661b16d5b44ad758b0fad185fccf78ba3750308b787e0",
+      "source_frame_rgb_sha256": "0c4bbf03dcc52a85ced25be54f24111ef94872342f626be1b4a73d114e0001ea",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "2774a7a8a883794583f804d42579926075d7abaefaec665b27c88dd5fb46e59a",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 1,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "grass block",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 31.8000 4.0000 42.9600 -13.8462 21.2931"
+      "source_roi_xyxy": [
+        48,
+        0,
+        75,
+        22
+      ],
+      "source_roi_normalized": [
+        0.5,
+        0.0,
+        0.78125,
+        0.22916666666666666
+      ],
+      "distractor_type": "shaded_leaves",
+      "source_heatmap": {
+        "path": "harvest_log_in_plains/run_00/heatmaps/episode_019.npz",
+        "sha256": "31eeb25801e0a25c00e019a6260c7d275bde373de52883753bc7d4b5cb35b560",
+        "key": "policy_heatmap",
+        "window_xyxy": [
+          35,
+          0,
+          44,
+          9
+        ],
+        "mean_uint8": 229.6914,
+        "frame_max_window_mean_uint8": 229.6914
+      }
     },
     {
       "task_id": "harvest_log_in_plains",
       "split": "train",
       "role": "negative",
-      "path": "negative_grass_flowers_004.png",
+      "path": "negative_village_sky_004.png",
       "review_id": "N04",
       "roi": [
         0.0,
@@ -711,45 +858,63 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        13,
-        28,
-        86,
-        65
+      "annotation": "村庄上方晴空",
+      "sha256": "38e0f2c303f6fb87732ab38f49e046cdda22f664822b3000ee0b06cc3b883cbc",
+      "world_group": 9874424,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_log_in_plains/run_00/videos/episode_015.mp4",
+      "source_video_sha256": "a875ae26ee893897996f3c3d4f4bd1bf9d2a4b1aea531ea4de951a61973a7928",
+      "source_trace": "harvest_log_in_plains/run_00/traces/episode_015.jsonl",
+      "source_episode": 15,
+      "source_episode_seed": 15,
+      "frame": 100,
+      "biome_id": 1,
+      "camera_position_xyz": [
+        -209.2899932861328,
+        76.02442169189453,
+        237.74478149414062
       ],
-      "source_roi_normalized": [
-        0.13541666666666666,
-        0.2916666666666667,
-        0.8958333333333334,
-        0.6770833333333334
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "草丛与花干扰样本，画面取自独立的无目标取景区。",
-      "sha256": "268cec36c529e592871e3ab3321e1eadd76f322801a70d1ce5bc4c962c46752e",
-      "world_group": 13256350,
-      "world_seed": 7414100,
-      "source_replay": "harvest_log_in_plains-fixture-7414100.npz",
-      "frame": 7,
-      "source_sha256": "911f49396075773a9c73dc1b878b14e107e46f96596051652dab481dd09a366a",
-      "mission_sha256": "bb00e964eac93392974cfacc939b784856e6f390b81145d798bcfa32925c7b16",
+      "source_frame_rgb_sha256": "95d437412f1c8f1a4fd70202e8d6dc364f0521144fd60cac4dab94629d7302fe",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "61089b22c63cfcc36381f9f3a9cdf4fd7781651dcd604574cc9686564310ecf7",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": "green_0",
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "grass",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 47.8000 4.0000 42.9600 -13.8462 26.2114"
+      "source_roi_xyxy": [
+        56,
+        7,
+        86,
+        32
+      ],
+      "source_roi_normalized": [
+        0.5833333333333334,
+        0.07291666666666667,
+        0.8958333333333334,
+        0.3333333333333333
+      ],
+      "distractor_type": "village_sky",
+      "source_heatmap": {
+        "path": "harvest_log_in_plains/run_00/heatmaps/episode_015.npz",
+        "sha256": "8c33981fc813d8de77029d1a8fa185d5418b95a8381eff4e7913c00575c646ec",
+        "key": "policy_heatmap",
+        "window_xyxy": [
+          43,
+          9,
+          52,
+          18
+        ],
+        "mean_uint8": 58.3086,
+        "frame_max_window_mean_uint8": 58.3086
+      }
     },
     {
       "task_id": "harvest_log_in_plains",
       "split": "train",
       "role": "negative",
-      "path": "negative_dirt_005.png",
+      "path": "negative_speckled_leaves_005.png",
       "review_id": "N05",
       "roi": [
         0.0,
@@ -757,45 +922,63 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        24,
-        11,
-        76,
-        62
+      "annotation": "透光叶片",
+      "sha256": "382ede1018173f5d7001499c9389ef42910357e39f0d83a314705ee97b95436b",
+      "world_group": 6635756,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_log_in_plains/run_00/videos/episode_011.mp4",
+      "source_video_sha256": "896c21f4d3243c00e7135ac2a1d0d97be8402d7d1bb135b96f6f7d77449fbb8c",
+      "source_trace": "harvest_log_in_plains/run_00/traces/episode_011.jsonl",
+      "source_episode": 11,
+      "source_episode_seed": 11,
+      "frame": 145,
+      "biome_id": 1,
+      "camera_position_xyz": [
+        -158.09719848632812,
+        72.25220489501953,
+        255.60879516601562
       ],
-      "source_roi_normalized": [
-        0.25,
-        0.11458333333333333,
-        0.7916666666666666,
-        0.6458333333333334
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "泥土干扰样本，画面取自独立的无目标取景区。",
-      "sha256": "e26b36618506c9a905b10c6edce6a545e8a76bf4f4a605d13b5a51e520ccfdad",
-      "world_group": 5955741,
-      "world_seed": 7413100,
-      "source_replay": "harvest_log_in_plains-fixture-7413100.npz",
-      "frame": 21,
-      "source_sha256": "e0b62a98f7d0b7bce4e6f6340302d8dae631131927cb6093ebf80e23496ae8eb",
-      "mission_sha256": "c0096aff2ec9d2b4953fdcf4860993cdffcf14165816857690c57cb1f939c37a",
+      "source_frame_rgb_sha256": "8b2c3d8a66fbac09ee4dec90baff59b345bc4821a7a3f120ce67ef0b19fab762",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "4123f0c2f45234287b9d93a970d0a0d200e9742659c2869670ae6d54403ddf73",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "dirt",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 63.8000 4.0000 42.9600 -18.9390 8.1794"
+      "source_roi_xyxy": [
+        19,
+        10,
+        46,
+        37
+      ],
+      "source_roi_normalized": [
+        0.19791666666666666,
+        0.10416666666666667,
+        0.4791666666666667,
+        0.3854166666666667
+      ],
+      "distractor_type": "speckled_leaves",
+      "source_heatmap": {
+        "path": "harvest_log_in_plains/run_00/heatmaps/episode_011.npz",
+        "sha256": "828d234319a52c40cf1f2c0dc27300821fae03768025dd2bbaedb110cc365bec",
+        "key": "policy_heatmap",
+        "window_xyxy": [
+          18,
+          11,
+          27,
+          20
+        ],
+        "mean_uint8": 226.8272,
+        "frame_max_window_mean_uint8": 226.8272
+      }
     },
     {
       "task_id": "harvest_log_in_plains",
       "split": "train",
       "role": "negative",
-      "path": "negative_stone_006.png",
+      "path": "negative_tall_grass_006.png",
       "review_id": "N06",
       "roi": [
         0.0,
@@ -803,45 +986,63 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        19,
-        12,
-        78,
-        65
+      "annotation": "平原高草",
+      "sha256": "57ce4e81fb111c4097cbd9964f47d6c7f23fac88a38cb053a895d8553e1b1b98",
+      "world_group": 1135183,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_log_in_plains/run_00/videos/episode_002.mp4",
+      "source_video_sha256": "c6ca4e9c68d792e5c48266292fddb9d88e80399cca3e3f31313fed32c3ceeedc",
+      "source_trace": "harvest_log_in_plains/run_00/traces/episode_002.jsonl",
+      "source_episode": 2,
+      "source_episode_seed": 2,
+      "frame": 64,
+      "biome_id": 1,
+      "camera_position_xyz": [
+        174.16519165039062,
+        68.0,
+        208.65626525878906
       ],
-      "source_roi_normalized": [
-        0.19791666666666666,
-        0.125,
-        0.8125,
-        0.6770833333333334
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "石头干扰样本，画面取自独立的无目标取景区。",
-      "sha256": "c6422f950964e6d1619673767e471fa543898ee00636610454d74a7f6e08de57",
-      "world_group": 1881940,
-      "world_seed": 7413101,
-      "source_replay": "harvest_log_in_plains-fixture-7413101.npz",
-      "frame": 22,
-      "source_sha256": "3cdf308e4111013292801fc2947ab9923f3c2e4241c588684baa74686694972c",
-      "mission_sha256": "93c72808065da2fb4da661b16d5b44ad758b0fad185fccf78ba3750308b787e0",
+      "source_frame_rgb_sha256": "99d85eaeca3c194d3f3a385a7349d25e4956bd5969c26c475db3068a98aebe8c",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "b65fc7dea01481ab84a66767122f247f79631f3f94c226a1c9dd67729b37ca3d",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 1,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "stone",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 80.5000 4.0000 43.2800 -0.0000 10.2169"
+      "source_roi_xyxy": [
+        57,
+        47,
+        77,
+        65
+      ],
+      "source_roi_normalized": [
+        0.59375,
+        0.4895833333333333,
+        0.8020833333333334,
+        0.6770833333333334
+      ],
+      "distractor_type": "tall_grass",
+      "source_heatmap": {
+        "path": "harvest_log_in_plains/run_00/heatmaps/episode_002.npz",
+        "sha256": "d0ceffe85a1b01df7c53bc613cd5956e7c16f62d6e110482ee59a0101661e604",
+        "key": "policy_heatmap",
+        "window_xyxy": [
+          38,
+          32,
+          47,
+          41
+        ],
+        "mean_uint8": 207.6296,
+        "frame_max_window_mean_uint8": 223.9877
+      }
     },
     {
       "task_id": "harvest_log_in_plains",
       "split": "train",
       "role": "negative",
-      "path": "negative_sky_horizon_007.png",
+      "path": "negative_sky_gap_007.png",
       "review_id": "N07",
       "roi": [
         0.0,
@@ -849,45 +1050,63 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        14,
-        20,
-        81,
-        65
+      "annotation": "树间蓝天",
+      "sha256": "d457414bb73439fdecf91ff311f602fe875b08e7f2920172eff64d1d3d2f0277",
+      "world_group": 3927491,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_log_in_plains/run_00/videos/episode_008.mp4",
+      "source_video_sha256": "449a5d3bd778bd282f5df0bbcdff33f8131f8782af39067192acaaa74a5a35cb",
+      "source_trace": "harvest_log_in_plains/run_00/traces/episode_008.jsonl",
+      "source_episode": 8,
+      "source_episode_seed": 8,
+      "frame": 66,
+      "biome_id": 1,
+      "camera_position_xyz": [
+        128.0999298095703,
+        68.12129974365234,
+        257.4632263183594
       ],
-      "source_roi_normalized": [
-        0.14583333333333334,
-        0.20833333333333334,
-        0.84375,
-        0.6770833333333334
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "天空与地平线干扰样本，画面取自独立的无目标取景区。",
-      "sha256": "bfa1e3c5186ba54d31801f9a4dc06546bcc1f54d3c97e040eacc398d31dd5bac",
-      "world_group": 5955741,
-      "world_seed": 7413100,
-      "source_replay": "harvest_log_in_plains-fixture-7413100.npz",
-      "frame": 24,
-      "source_sha256": "e0b62a98f7d0b7bce4e6f6340302d8dae631131927cb6093ebf80e23496ae8eb",
-      "mission_sha256": "c0096aff2ec9d2b4953fdcf4860993cdffcf14165816857690c57cb1f939c37a",
+      "source_frame_rgb_sha256": "64ec62e5bc1ea8f8f11eb9804db47caa5712ee42fee9b940b5bb83edd597cd06",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "e6de36a76f0ac5b2e9e26af4a5c111588fc1e50f5802d5b41791beb7f987a566",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "air",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 96.5000 4.0000 43.1000 0.0000 -7.0000"
+      "source_roi_xyxy": [
+        30,
+        42,
+        50,
+        66
+      ],
+      "source_roi_normalized": [
+        0.3125,
+        0.4375,
+        0.5208333333333334,
+        0.6875
+      ],
+      "distractor_type": "sky_gap",
+      "source_heatmap": {
+        "path": "harvest_log_in_plains/run_00/heatmaps/episode_008.npz",
+        "sha256": "63225535fcec995d4352ee7704200d13ea9e6a4b74a2923fa24ab8fc3120eb19",
+        "key": "policy_heatmap",
+        "window_xyxy": [
+          22,
+          33,
+          31,
+          42
+        ],
+        "mean_uint8": 222.1975,
+        "frame_max_window_mean_uint8": 222.1975
+      }
     },
     {
       "task_id": "harvest_log_in_plains",
       "split": "train",
       "role": "negative",
-      "path": "negative_gravel_008.png",
+      "path": "negative_tall_grass_sky_008.png",
       "review_id": "N08",
       "roi": [
         0.0,
@@ -895,39 +1114,57 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        24,
-        12,
-        78,
-        64
+      "annotation": "草尖与天空",
+      "sha256": "d11fb56e6c371f827f515be6f4c95c4afe52b75f3e5daaea564230e34db588bc",
+      "world_group": 7502212,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_log_in_plains/run_00/videos/episode_010.mp4",
+      "source_video_sha256": "eeb45e439c556bc0c4f6ea498538fc1edad8b914fad63408ce0bad85f06245ef",
+      "source_trace": "harvest_log_in_plains/run_00/traces/episode_010.jsonl",
+      "source_episode": 10,
+      "source_episode_seed": 10,
+      "frame": 1,
+      "biome_id": 1,
+      "camera_position_xyz": [
+        -41.5,
+        70.0,
+        242.5
       ],
-      "source_roi_normalized": [
-        0.25,
-        0.125,
-        0.8125,
-        0.6666666666666666
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "沙砾干扰样本，画面取自独立的无目标取景区。",
-      "sha256": "5bf5bbbf15f45fa7755cd9316f0ff965b68c902de871e7c6175d0a04d2d48a99",
-      "world_group": 1881940,
-      "world_seed": 7413101,
-      "source_replay": "harvest_log_in_plains-fixture-7413101.npz",
-      "frame": 26,
-      "source_sha256": "3cdf308e4111013292801fc2947ab9923f3c2e4241c588684baa74686694972c",
-      "mission_sha256": "93c72808065da2fb4da661b16d5b44ad758b0fad185fccf78ba3750308b787e0",
+      "source_frame_rgb_sha256": "5820c55e1c79929a904ae2029bc0da7623ecc360ab3efd58eb97095d35837397",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "fc250d7224a39141f70c6177e8af2f3f7e74590ebd43a9e863637a2f75410f54",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 1,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "gravel",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 111.8000 4.0000 42.9600 -18.9390 8.1794"
+      "source_roi_xyxy": [
+        32,
+        43,
+        61,
+        63
+      ],
+      "source_roi_normalized": [
+        0.3333333333333333,
+        0.4479166666666667,
+        0.6354166666666666,
+        0.65625
+      ],
+      "distractor_type": "tall_grass_sky",
+      "source_heatmap": {
+        "path": "harvest_log_in_plains/run_00/heatmaps/episode_010.npz",
+        "sha256": "f6379f1f290c0af8eedabc8f9fa030406b550495cf2dbefafe734e748fa6c9dc",
+        "key": "policy_heatmap",
+        "window_xyxy": [
+          26,
+          30,
+          35,
+          39
+        ],
+        "mean_uint8": 110.0617,
+        "frame_max_window_mean_uint8": 110.0617
+      }
     }
   ]
 }
