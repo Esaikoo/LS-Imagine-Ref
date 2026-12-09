@@ -1,19 +1,27 @@
 {
   "version": 1,
   "task_id": "harvest_water_with_bucket",
+  "bank_revision": "WATERREG2",
   "curation": {
     "protocol": "compact_v1",
     "positive": 12,
     "negative": 8,
     "positive_min_side": 20
   },
-  "bank_revision": "PSCVBANK2",
+  "provenance": {
+    "archive": "project_archive_20261106/author_5tasks_20episodes",
+    "source_partition": "original policy evaluation episodes repurposed for gallery curation",
+    "world_identity": "unique forced-reset episode groups; actual world seeds were not archived",
+    "rgb_pipeline": "HUD-suppressed original RGB panel decoded from H.264, resized to 96x96 with INTER_AREA, then cropped",
+    "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
+    "negative_selection": "rank top-connected blue sky and sky boundary windows by local mean of 9x9 policy heatmap; verify RGB crops exclude water"
+  },
   "entries": [
     {
       "task_id": "harvest_water_with_bucket",
       "split": "train",
       "role": "positive",
-      "path": "positive_water_sand_001.png",
+      "path": "positive_grass_bank_001.png",
       "review_id": "P01",
       "roi": [
         0.0,
@@ -21,45 +29,51 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        18,
-        30,
-        81,
-        68
+      "annotation": "草岸近景",
+      "sha256": "3376d4bd3204c2dee1aee84760663c3def6abbfcdaa059a1b6e4b3f4979cd72f",
+      "world_group": 11177657,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_water_with_bucket/run_00/videos/episode_000.mp4",
+      "source_video_sha256": "f9a5c198840d77e451f79ed53b20b51ed4e71d7f790693f3babeac0c1dfd2242",
+      "source_trace": "harvest_water_with_bucket/run_00/traces/episode_000.jsonl",
+      "source_episode": 0,
+      "source_episode_seed": 0,
+      "frame": 557,
+      "biome": "plains",
+      "biome_id": 1,
+      "camera_position_xyz": [
+        -199.06373596191406,
+        64.0,
+        297.91143798828125
       ],
-      "source_roi_normalized": [
-        0.1875,
-        0.3125,
-        0.84375,
-        0.7083333333333334
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见沙岸水面，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "22628b4a3d35175002d33f14b1d3949ddf54a61952df91a576359fa8ac49c6e8",
-      "world_group": 12084366,
-      "world_seed": 7413200,
-      "source_replay": "harvest_water_with_bucket-fixture-7413200.npz",
-      "frame": 0,
-      "source_sha256": "ded12ddb3cb1b658c651e1269a778b8249ef3e2c9c6bf031bcfc1dd4a41c6827",
-      "mission_sha256": "c587f9800a2825820cc44a0143d2892562835ba14df7b444e7aae6020be8fc51",
+      "source_frame_rgb_sha256": "8d7782e448bc753e9066440282289e5d6c2227dd8d2c2520eafd310a79aba259",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "eef52ea05d26749ad932e27997af66510f7d5ddf714c78a75ea2df890a4e10fa",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "water",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 0.5000 4.0000 1.4000 -0.0000 32.7995"
+      "source_roi_xyxy": [
+        0,
+        15,
+        39,
+        56
+      ],
+      "source_roi_normalized": [
+        0.0,
+        0.15625,
+        0.40625,
+        0.5833333333333334
+      ],
+      "first_success_step": 621
     },
     {
       "task_id": "harvest_water_with_bucket",
       "split": "train",
       "role": "positive",
-      "path": "positive_water_sand_002.png",
+      "path": "positive_low_angle_002.png",
       "review_id": "P02",
       "roi": [
         0.0,
@@ -67,45 +81,51 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        10,
-        24,
-        84,
-        64
+      "annotation": "低视角水面",
+      "sha256": "6ea8f734e4b97a8a07248394d5216f442597b3068fee257ef172a38d59a6f374",
+      "world_group": 10665033,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_water_with_bucket/run_00/videos/episode_001.mp4",
+      "source_video_sha256": "c136d0553ec247dad8052a7332b5e51d8cd78c0de9099ad8778838a0d08da1c3",
+      "source_trace": "harvest_water_with_bucket/run_00/traces/episode_001.jsonl",
+      "source_episode": 1,
+      "source_episode_seed": 1,
+      "frame": 0,
+      "biome": "plains",
+      "biome_id": 1,
+      "camera_position_xyz": [
+        -165.5,
+        62.0,
+        243.5
       ],
-      "source_roi_normalized": [
-        0.10416666666666667,
-        0.25,
-        0.875,
-        0.6666666666666666
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见沙岸水面，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "392d0c5f8f660a417a1c2615e297d4abe87bdbee519e9952608b8b94511a5782",
-      "world_group": 12084366,
-      "world_seed": 7413200,
-      "source_replay": "harvest_water_with_bucket-fixture-7413200.npz",
-      "frame": 1,
-      "source_sha256": "ded12ddb3cb1b658c651e1269a778b8249ef3e2c9c6bf031bcfc1dd4a41c6827",
-      "mission_sha256": "c587f9800a2825820cc44a0143d2892562835ba14df7b444e7aae6020be8fc51",
+      "source_frame_rgb_sha256": "5a43c7950c8a1a06a370a14f3524344bfd1c81da497605032bd1a38d251b91d6",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "48b028030326d94b0250746f35cbbbfb4fdc41691845646f131f399c861f44b9",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "water",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p -1.5000 4.0000 1.1500 -34.1359 26.0220"
+      "source_roi_xyxy": [
+        10,
+        55,
+        56,
+        75
+      ],
+      "source_roi_normalized": [
+        0.10416666666666667,
+        0.5729166666666666,
+        0.5833333333333334,
+        0.78125
+      ],
+      "first_success_step": 6
     },
     {
       "task_id": "harvest_water_with_bucket",
       "split": "train",
       "role": "positive",
-      "path": "positive_water_sand_003.png",
+      "path": "positive_off_center_003.png",
       "review_id": "P03",
       "roi": [
         0.0,
@@ -113,45 +133,51 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        18,
-        32,
-        79,
-        70
+      "annotation": "斜视水池",
+      "sha256": "dabd40a94071300eb281764834bd9ef07c41f999518d55d6592cc800ecf7f5e9",
+      "world_group": 16419331,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_water_with_bucket/run_00/videos/episode_003.mp4",
+      "source_video_sha256": "3cd13f04ab59d0039d9aecfef3c3d90644b8771d8d168ff2d719b1cebde16eca",
+      "source_trace": "harvest_water_with_bucket/run_00/traces/episode_003.jsonl",
+      "source_episode": 3,
+      "source_episode_seed": 3,
+      "frame": 125,
+      "biome": "plains",
+      "biome_id": 1,
+      "camera_position_xyz": [
+        -252.40487670898438,
+        68.1767578125,
+        267.3227233886719
       ],
-      "source_roi_normalized": [
-        0.1875,
-        0.3333333333333333,
-        0.8229166666666666,
-        0.7291666666666666
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见沙岸水面，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "ac0d0add664daede6f53c5238acf3286252c4318660658143977d92ecedf0cb1",
-      "world_group": 12084366,
-      "world_seed": 7413200,
-      "source_replay": "harvest_water_with_bucket-fixture-7413200.npz",
-      "frame": 3,
-      "source_sha256": "ded12ddb3cb1b658c651e1269a778b8249ef3e2c9c6bf031bcfc1dd4a41c6827",
-      "mission_sha256": "c587f9800a2825820cc44a0143d2892562835ba14df7b444e7aae6020be8fc51",
+      "source_frame_rgb_sha256": "557fd7299f7521acdcdc7f456cbd23044c7d84d590c3726da8bf3d56046bda66",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "977e81bc1274488c7ef52da4391561b10adf98b7007f7225572a57156129fa2d",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "water",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 0.1000 5.0000 0.8500 -7.0165 39.9214"
+      "source_roi_xyxy": [
+        12,
+        25,
+        54,
+        61
+      ],
+      "source_roi_normalized": [
+        0.125,
+        0.2604166666666667,
+        0.5625,
+        0.6354166666666666
+      ],
+      "first_success_step": 133
     },
     {
       "task_id": "harvest_water_with_bucket",
       "split": "train",
       "role": "positive",
-      "path": "positive_water_gravel_004.png",
+      "path": "positive_mixed_bank_004.png",
       "review_id": "P04",
       "roi": [
         0.0,
@@ -159,45 +185,51 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        11,
-        25,
-        85,
-        64
+      "annotation": "水面与草岸",
+      "sha256": "6122a93bfc87ffaddc15623e72033a4652e4de592db930fac86241ef3ddc04b8",
+      "world_group": 8373362,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_water_with_bucket/run_00/videos/episode_004.mp4",
+      "source_video_sha256": "6974fccaa4e4678ed39d354a1726febf34bf3b68f209134bb1ed108006523bfa",
+      "source_trace": "harvest_water_with_bucket/run_00/traces/episode_004.jsonl",
+      "source_episode": 4,
+      "source_episode_seed": 4,
+      "frame": 686,
+      "biome": "plains",
+      "biome_id": 1,
+      "camera_position_xyz": [
+        -156.81964111328125,
+        67.25220489501953,
+        283.0260314941406
       ],
-      "source_roi_normalized": [
-        0.11458333333333333,
-        0.2604166666666667,
-        0.8854166666666666,
-        0.6666666666666666
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见沙砾岸水面，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "807cd8700871165b94d52ddeb3923abd6cad3db7a00e8d9af82ec2292bf425a5",
-      "world_group": 12084366,
-      "world_seed": 7413200,
-      "source_replay": "harvest_water_with_bucket-fixture-7413200.npz",
-      "frame": 5,
-      "source_sha256": "ded12ddb3cb1b658c651e1269a778b8249ef3e2c9c6bf031bcfc1dd4a41c6827",
-      "mission_sha256": "c587f9800a2825820cc44a0143d2892562835ba14df7b444e7aae6020be8fc51",
+      "source_frame_rgb_sha256": "7af757241c3321c912d80ae361423ca5dd5116d67634fefd8f2fa091ef56f787",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "e438e01ddcd3e028cfa58466adb04aa5b8b24cac90e7bd649931dcc33770ef16",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "water",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 14.5000 4.0000 1.1500 -34.1359 26.0220"
+      "source_roi_xyxy": [
+        14,
+        19,
+        51,
+        56
+      ],
+      "source_roi_normalized": [
+        0.14583333333333334,
+        0.19791666666666666,
+        0.53125,
+        0.5833333333333334
+      ],
+      "first_success_step": 694
     },
     {
       "task_id": "harvest_water_with_bucket",
       "split": "train",
       "role": "positive",
-      "path": "positive_water_gravel_005.png",
+      "path": "positive_sand_bank_005.png",
       "review_id": "P05",
       "roi": [
         0.0,
@@ -205,45 +237,51 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        22,
-        28,
-        85,
-        66
+      "annotation": "浅水与砂岸",
+      "sha256": "5ac4cf0ad7d5cd6a85eba9df9f391ddc0e10d8c735a8151eaf9b87ee2a504231",
+      "world_group": 3721015,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_water_with_bucket/run_00/videos/episode_005.mp4",
+      "source_video_sha256": "d63c2b544d6f26f2cf169683ac1a3e69eb7a7fd03007a23076e6b99d8dadfeae",
+      "source_trace": "harvest_water_with_bucket/run_00/traces/episode_005.jsonl",
+      "source_episode": 5,
+      "source_episode_seed": 5,
+      "frame": 321,
+      "biome": "plains",
+      "biome_id": 1,
+      "camera_position_xyz": [
+        124.58545684814453,
+        69.16610717773438,
+        289.0294189453125
       ],
-      "source_roi_normalized": [
-        0.22916666666666666,
-        0.2916666666666667,
-        0.8854166666666666,
-        0.6875
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见沙砾岸水面，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "bcf31075a64794a7f6b9cf0061d5dd9193f115c97eb596d14a146189f2ac23be",
-      "world_group": 12084366,
-      "world_seed": 7413200,
-      "source_replay": "harvest_water_with_bucket-fixture-7413200.npz",
-      "frame": 6,
-      "source_sha256": "ded12ddb3cb1b658c651e1269a778b8249ef3e2c9c6bf031bcfc1dd4a41c6827",
-      "mission_sha256": "c587f9800a2825820cc44a0143d2892562835ba14df7b444e7aae6020be8fc51",
+      "source_frame_rgb_sha256": "c34e6efdee1fbf33cedd84a67d34c5ae9a01afc7211e62f8dbdeff89bd348c60",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "ff790be4ec945dd3c8646bd18fa5771e20de1c85d240ac0ab56abca6bb849bcf",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "water",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 18.9000 4.0000 0.1000 30.9638 20.4560"
+      "source_roi_xyxy": [
+        19,
+        15,
+        63,
+        47
+      ],
+      "source_roi_normalized": [
+        0.19791666666666666,
+        0.15625,
+        0.65625,
+        0.4895833333333333
+      ],
+      "first_success_step": 323
     },
     {
       "task_id": "harvest_water_with_bucket",
       "split": "train",
       "role": "positive",
-      "path": "positive_water_gravel_006.png",
+      "path": "positive_grass_islet_006.png",
       "review_id": "P06",
       "roi": [
         0.0,
@@ -251,45 +289,51 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        17,
-        27,
-        79,
-        68
+      "annotation": "水中草块",
+      "sha256": "0f1fafe13ecda866906d49da81b8f794bdfb46d3baa927aaccaecc2b2629e5e7",
+      "world_group": 6842984,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_water_with_bucket/run_00/videos/episode_006.mp4",
+      "source_video_sha256": "731ca00775b3a356651ecbeadf9e5cbca0d70e109e739d11f33b663458d366b5",
+      "source_trace": "harvest_water_with_bucket/run_00/traces/episode_006.jsonl",
+      "source_episode": 6,
+      "source_episode_seed": 6,
+      "frame": 580,
+      "biome": "plains",
+      "biome_id": 1,
+      "camera_position_xyz": [
+        -253.63307189941406,
+        69.0,
+        267.1315002441406
       ],
-      "source_roi_normalized": [
-        0.17708333333333334,
-        0.28125,
-        0.8229166666666666,
-        0.7083333333333334
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见沙砾岸水面，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "39c78bb0786a73babf1859a4e6a6211cb38a49c4a4245bcf3b21204979bcafe6",
-      "world_group": 12084366,
-      "world_seed": 7413200,
-      "source_replay": "harvest_water_with_bucket-fixture-7413200.npz",
-      "frame": 7,
-      "source_sha256": "ded12ddb3cb1b658c651e1269a778b8249ef3e2c9c6bf031bcfc1dd4a41c6827",
-      "mission_sha256": "c587f9800a2825820cc44a0143d2892562835ba14df7b444e7aae6020be8fc51",
+      "source_frame_rgb_sha256": "d29eddbdc4ef137a6dfd7dbc564ac54ebcfd6b2d0cb14f121f3377d56ccab4e8",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "33907b5bf626d232a4d6b5a0f93141c3c897d38b61748004c244bacb89b88206",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "water",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 16.1000 5.0000 0.8500 -7.0165 39.9214"
+      "source_roi_xyxy": [
+        10,
+        14,
+        54,
+        58
+      ],
+      "source_roi_normalized": [
+        0.10416666666666667,
+        0.14583333333333334,
+        0.5625,
+        0.6041666666666666
+      ],
+      "first_success_step": 644
     },
     {
       "task_id": "harvest_water_with_bucket",
       "split": "train",
       "role": "positive",
-      "path": "positive_water_stone_007.png",
+      "path": "positive_dirt_slope_007.png",
       "review_id": "P07",
       "roi": [
         0.0,
@@ -297,45 +341,51 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        11,
-        33,
-        83,
-        65
+      "annotation": "坡底水面",
+      "sha256": "2e73e6d24a778a983730a3f3ead8a3c61361e51d2bac655d5f86c4e452006fd4",
+      "world_group": 2290232,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_water_with_bucket/run_00/videos/episode_008.mp4",
+      "source_video_sha256": "d084d8d38e7acaef023cf7ce9da015978b20236944648fb73d534e9fed7daa78",
+      "source_trace": "harvest_water_with_bucket/run_00/traces/episode_008.jsonl",
+      "source_episode": 8,
+      "source_episode_seed": 8,
+      "frame": 52,
+      "biome": "plains",
+      "biome_id": 1,
+      "camera_position_xyz": [
+        59.728515625,
+        73.16610717773438,
+        255.40834045410156
       ],
-      "source_roi_normalized": [
-        0.11458333333333333,
-        0.34375,
-        0.8645833333333334,
-        0.6770833333333334
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见石岸水面，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "bdc9cf6764d2b9556bf5dde999b652834e55505ee7477a3e90249626980fc8dd",
-      "world_group": 12084366,
-      "world_seed": 7413200,
-      "source_replay": "harvest_water_with_bucket-fixture-7413200.npz",
-      "frame": 8,
-      "source_sha256": "ded12ddb3cb1b658c651e1269a778b8249ef3e2c9c6bf031bcfc1dd4a41c6827",
-      "mission_sha256": "c587f9800a2825820cc44a0143d2892562835ba14df7b444e7aae6020be8fc51",
+      "source_frame_rgb_sha256": "e608b3061317231afad32f9ec1c74a2e8ee1f955992d76bf9c810530fccf4428",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "d05826449cf36e95b61840528d4c47f9f12fb4f8b074d5e55c9f3e7783e7baaf",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "water",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 32.5000 4.0000 1.4000 -0.0000 32.7995"
+      "source_roi_xyxy": [
+        8,
+        28,
+        44,
+        57
+      ],
+      "source_roi_normalized": [
+        0.08333333333333333,
+        0.2916666666666667,
+        0.4583333333333333,
+        0.59375
+      ],
+      "first_success_step": 68
     },
     {
       "task_id": "harvest_water_with_bucket",
       "split": "train",
       "role": "positive",
-      "path": "positive_water_stone_008.png",
+      "path": "positive_curved_sand_bank_008.png",
       "review_id": "P08",
       "roi": [
         0.0,
@@ -343,45 +393,51 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        13,
-        22,
-        91,
-        69
+      "annotation": "曲折砂岸",
+      "sha256": "e3faf38ff1718dc07136b1427da9a93cd212e3caae60cc04b3ce62facc9bd215",
+      "world_group": 4078626,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_water_with_bucket/run_00/videos/episode_009.mp4",
+      "source_video_sha256": "55371876ec50e3891a6ca6c1eb3f5a825e3fa2cc1d8b9a69ee77ef08a2d3a0f4",
+      "source_trace": "harvest_water_with_bucket/run_00/traces/episode_009.jsonl",
+      "source_episode": 9,
+      "source_episode_seed": 9,
+      "frame": 572,
+      "biome": "plains",
+      "biome_id": 1,
+      "camera_position_xyz": [
+        -118.34229278564453,
+        64.1767578125,
+        265.03936767578125
       ],
-      "source_roi_normalized": [
-        0.13541666666666666,
-        0.22916666666666666,
-        0.9479166666666666,
-        0.71875
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见石岸水面，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "97775dbfd583d96cfef396b7e4b6c9935eb1e0b1e1ef30f92ddc0caa4a30f1e4",
-      "world_group": 12084366,
-      "world_seed": 7413200,
-      "source_replay": "harvest_water_with_bucket-fixture-7413200.npz",
-      "frame": 10,
-      "source_sha256": "ded12ddb3cb1b658c651e1269a778b8249ef3e2c9c6bf031bcfc1dd4a41c6827",
-      "mission_sha256": "c587f9800a2825820cc44a0143d2892562835ba14df7b444e7aae6020be8fc51",
+      "source_frame_rgb_sha256": "dc951c07b2da7034b171cc9184d617ba1268eae069835e990fde45c179b7576d",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "1531ce489f667f5f1eed46f4087383dc53173f2c22d04a1785316569299596c3",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "water",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 34.9000 4.0000 0.1000 30.9638 20.4560"
+      "source_roi_xyxy": [
+        18,
+        19,
+        58,
+        56
+      ],
+      "source_roi_normalized": [
+        0.1875,
+        0.19791666666666666,
+        0.6041666666666666,
+        0.5833333333333334
+      ],
+      "first_success_step": 580
     },
     {
       "task_id": "harvest_water_with_bucket",
       "split": "train",
       "role": "positive",
-      "path": "positive_water_stone_009.png",
+      "path": "positive_shallow_basin_009.png",
       "review_id": "P09",
       "roi": [
         0.0,
@@ -389,45 +445,51 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        14,
-        30,
-        84,
-        67
+      "annotation": "泥岸浅水",
+      "sha256": "47eb9a95729a3dd04ed4d4b8f99d5b2c5ec7079f2a7b531ce3b0f68a3e41292b",
+      "world_group": 2707142,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_water_with_bucket/run_00/videos/episode_011.mp4",
+      "source_video_sha256": "298662a24692bb437cebed797dacbab4dceac6746ac752c83a198be4495dbaac",
+      "source_trace": "harvest_water_with_bucket/run_00/traces/episode_011.jsonl",
+      "source_episode": 11,
+      "source_episode_seed": 11,
+      "frame": 640,
+      "biome": "plains",
+      "biome_id": 1,
+      "camera_position_xyz": [
+        63.807498931884766,
+        66.49520111083984,
+        316.0677490234375
       ],
-      "source_roi_normalized": [
-        0.14583333333333334,
-        0.3125,
-        0.875,
-        0.6979166666666666
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见石岸水面，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "b1e2835a1bb579299d3a637a1edf418aef9ccf968b5d4ad248e589c1fe277ba6",
-      "world_group": 6463620,
-      "world_seed": 7413201,
-      "source_replay": "harvest_water_with_bucket-fixture-7413201.npz",
-      "frame": 4,
-      "source_sha256": "79c698de69701a2738afcc4d91c15e3c8f971046f39cf49e6fa3512c55d84665",
-      "mission_sha256": "22b0725adba05800124a2d3d078fce35ca2e0a6c488dbd219684e6631b6974a5",
+      "source_frame_rgb_sha256": "51d6b426728aa4d00efe92df4c06c69ebbc07713d47a711386a6b1684a434780",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "b973d00813ba3511c141e0c9085c361f812fc840ea48886c39a361d1c9b956c4",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 1,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "water",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 16.5000 4.0000 1.4000 -0.0000 32.7995"
+      "source_roi_xyxy": [
+        22,
+        29,
+        57,
+        56
+      ],
+      "source_roi_normalized": [
+        0.22916666666666666,
+        0.3020833333333333,
+        0.59375,
+        0.5833333333333334
+      ],
+      "first_success_step": 672
     },
     {
       "task_id": "harvest_water_with_bucket",
       "split": "train",
       "role": "positive",
-      "path": "positive_water_dirt_010.png",
+      "path": "positive_high_angle_010.png",
       "review_id": "P10",
       "roi": [
         0.0,
@@ -435,45 +497,51 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        12,
-        26,
-        83,
-        67
+      "annotation": "俯视水面",
+      "sha256": "1a27839f206377dad0e264df1db48b6fa69c8c45fa6b2afc5397cb4e0ed3a583",
+      "world_group": 8562282,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_water_with_bucket/run_00/videos/episode_015.mp4",
+      "source_video_sha256": "6674e74ed3a812ec5bbd1191bae69724da054cbe4c856d6ca0e75b9ad2ddf93d",
+      "source_trace": "harvest_water_with_bucket/run_00/traces/episode_015.jsonl",
+      "source_episode": 15,
+      "source_episode_seed": 15,
+      "frame": 80,
+      "biome": "plains",
+      "biome_id": 1,
+      "camera_position_xyz": [
+        147.5301971435547,
+        71.12129974365234,
+        245.7710418701172
       ],
-      "source_roi_normalized": [
-        0.125,
-        0.2708333333333333,
-        0.8645833333333334,
-        0.6979166666666666
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见泥岸水面，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "774643746a1a3eec1bd6cb380d983a56099ea02f254d6174739b4e933bd09dd7",
-      "world_group": 6463620,
-      "world_seed": 7413201,
-      "source_replay": "harvest_water_with_bucket-fixture-7413201.npz",
-      "frame": 0,
-      "source_sha256": "79c698de69701a2738afcc4d91c15e3c8f971046f39cf49e6fa3512c55d84665",
-      "mission_sha256": "22b0725adba05800124a2d3d078fce35ca2e0a6c488dbd219684e6631b6974a5",
+      "source_frame_rgb_sha256": "48338ca1d45e6efb123387756b584d5c6d963376668b1b9d32a4b27fb4605e82",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "a22bbb197fe0a5dcdd8b919ed00a1cee0b762a9c6e7d8eb29db0bfb7b3cda5c3",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 1,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "water",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 0.5000 4.0000 1.4000 -0.0000 32.7995"
+      "source_roi_xyxy": [
+        13,
+        21,
+        54,
+        61
+      ],
+      "source_roi_normalized": [
+        0.13541666666666666,
+        0.21875,
+        0.5625,
+        0.6354166666666666
+      ],
+      "first_success_step": 96
     },
     {
       "task_id": "harvest_water_with_bucket",
       "split": "train",
       "role": "positive",
-      "path": "positive_water_dirt_011.png",
+      "path": "positive_open_plains_011.png",
       "review_id": "P11",
       "roi": [
         0.0,
@@ -481,45 +549,51 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        16,
-        26,
-        86,
-        68
+      "annotation": "开阔水池",
+      "sha256": "89557b9e0b973f64f35b1137195e9d980e1906735bc274840baa5c2c4c2787e7",
+      "world_group": 7818572,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_water_with_bucket/run_00/videos/episode_017.mp4",
+      "source_video_sha256": "4d703bd27b1889876860b0bab0c4e377ca1b5fa02b0e81c104a25515327d165a",
+      "source_trace": "harvest_water_with_bucket/run_00/traces/episode_017.jsonl",
+      "source_episode": 17,
+      "source_episode_seed": 17,
+      "frame": 344,
+      "biome": "plains",
+      "biome_id": 1,
+      "camera_position_xyz": [
+        -33.7990837097168,
+        68.79673767089844,
+        278.5128479003906
       ],
-      "source_roi_normalized": [
-        0.16666666666666666,
-        0.2708333333333333,
-        0.8958333333333334,
-        0.7083333333333334
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见泥岸水面，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "790ca8412ff1f8c64d3a370095ee0b524f0f895bce0d95520df9dfeb1408269a",
-      "world_group": 6463620,
-      "world_seed": 7413201,
-      "source_replay": "harvest_water_with_bucket-fixture-7413201.npz",
-      "frame": 2,
-      "source_sha256": "79c698de69701a2738afcc4d91c15e3c8f971046f39cf49e6fa3512c55d84665",
-      "mission_sha256": "22b0725adba05800124a2d3d078fce35ca2e0a6c488dbd219684e6631b6974a5",
+      "source_frame_rgb_sha256": "5740a5e9c36bde94d1fd436707ab9bd4f5e9a7b27acfc3e7b00e3e07633b1695",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "2309109dc5acbedd5cbc54d809bcd1f0c4224c6d23375095701f3129e1736e41",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 1,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "water",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 2.9000 4.0000 0.1000 30.9638 20.4560"
+      "source_roi_xyxy": [
+        12,
+        16,
+        53,
+        52
+      ],
+      "source_roi_normalized": [
+        0.125,
+        0.16666666666666666,
+        0.5520833333333334,
+        0.5416666666666666
+      ],
+      "first_success_step": 360
     },
     {
       "task_id": "harvest_water_with_bucket",
       "split": "train",
       "role": "positive",
-      "path": "positive_water_sand_012.png",
+      "path": "positive_grass_flowers_012.png",
       "review_id": "P12",
       "roi": [
         0.0,
@@ -527,45 +601,51 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        12,
-        24,
-        87,
-        65
+      "annotation": "短草岸水面",
+      "sha256": "1863cb94de15d546e4066aa523b03fd220d2478dde3e0179b495d6bc41617dc7",
+      "world_group": 270941,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_water_with_bucket/run_00/videos/episode_019.mp4",
+      "source_video_sha256": "e4efa821c583976aa652f5a38390a6140521453a8f0c52e3b7cd13658d966819",
+      "source_trace": "harvest_water_with_bucket/run_00/traces/episode_019.jsonl",
+      "source_episode": 19,
+      "source_episode_seed": 19,
+      "frame": 186,
+      "biome": "plains",
+      "biome_id": 1,
+      "camera_position_xyz": [
+        -141.22470092773438,
+        69.25220489501953,
+        261.923583984375
       ],
-      "source_roi_normalized": [
-        0.125,
-        0.25,
-        0.90625,
-        0.6770833333333334
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "原生 RGB 可见沙岸水面，裁剪保留目标，使用正式训练 HUD 遮罩。",
-      "sha256": "68cec707c87c971af781260f000c2910d745419213463c27970cb8ca48519dfb",
-      "world_group": 6463620,
-      "world_seed": 7413201,
-      "source_replay": "harvest_water_with_bucket-fixture-7413201.npz",
-      "frame": 11,
-      "source_sha256": "79c698de69701a2738afcc4d91c15e3c8f971046f39cf49e6fa3512c55d84665",
-      "mission_sha256": "22b0725adba05800124a2d3d078fce35ca2e0a6c488dbd219684e6631b6974a5",
+      "source_frame_rgb_sha256": "15ef784911bd880e571912702957d6167f0a280f68b4d55a90c110102a21afc1",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "f4bf8f687ca498c6d2727e33f5dcc9ef456eeb8a59dce01600bcee53b8cff27d",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 1,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "water",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 32.1000 5.0000 0.8500 -7.0165 39.9214"
+      "source_roi_xyxy": [
+        24,
+        18,
+        69,
+        54
+      ],
+      "source_roi_normalized": [
+        0.25,
+        0.1875,
+        0.71875,
+        0.5625
+      ],
+      "first_success_step": 188
     },
     {
       "task_id": "harvest_water_with_bucket",
       "split": "train",
       "role": "negative",
-      "path": "negative_clear_sky_001.png",
+      "path": "negative_dark_blue_sky_001.png",
       "review_id": "N01",
       "roi": [
         0.0,
@@ -573,45 +653,64 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        10,
-        7,
-        84,
-        64
+      "annotation": "深蓝天空",
+      "sha256": "4361aad29350c84f3c6b4135b9798e009e997bfacc80308cbb053030222c46b1",
+      "world_group": 11177657,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_water_with_bucket/run_00/videos/episode_000.mp4",
+      "source_video_sha256": "f9a5c198840d77e451f79ed53b20b51ed4e71d7f790693f3babeac0c1dfd2242",
+      "source_trace": "harvest_water_with_bucket/run_00/traces/episode_000.jsonl",
+      "source_episode": 0,
+      "source_episode_seed": 0,
+      "frame": 0,
+      "biome": "plains",
+      "biome_id": 1,
+      "camera_position_xyz": [
+        -141.5,
+        70.0,
+        247.5
       ],
-      "source_roi_normalized": [
-        0.10416666666666667,
-        0.07291666666666667,
-        0.875,
-        0.6666666666666666
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "开阔蓝天干扰样本，画面取自独立的无目标取景区。",
-      "sha256": "a504819127e5b76e062756a36b64482541745ec53cc6d9a69811d3c3259eb5ea",
-      "world_group": 6463620,
-      "world_seed": 7413201,
-      "source_replay": "harvest_water_with_bucket-fixture-7413201.npz",
-      "frame": 12,
-      "source_sha256": "79c698de69701a2738afcc4d91c15e3c8f971046f39cf49e6fa3512c55d84665",
-      "mission_sha256": "22b0725adba05800124a2d3d078fce35ca2e0a6c488dbd219684e6631b6974a5",
+      "source_frame_rgb_sha256": "95bf9a45e7a0b22fe3d24af3fba709c2e7be9c05daa3e0b749f7fae7ab1135ce",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "c39ef4fc0e886116f7cda00a9bafc9d3586cd7ef97b0926967c24f3614a5780e",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 1,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "air",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 0.5000 4.0000 43.1000 32.0000 -57.0000"
+      "source_roi_xyxy": [
+        65,
+        0,
+        94,
+        21
+      ],
+      "source_roi_normalized": [
+        0.6770833333333334,
+        0.0,
+        0.9791666666666666,
+        0.21875
+      ],
+      "distractor_type": "dark_blue_sky",
+      "source_heatmap": {
+        "path": "harvest_water_with_bucket/run_00/heatmaps/episode_000.npz",
+        "sha256": "d3ddb0f864ec93f35c5deeffdcdcbfabaa878138745eb83d432bb21913ec35dc",
+        "key": "policy_heatmap",
+        "window_xyxy": [
+          49,
+          0,
+          58,
+          9
+        ],
+        "mean_uint8": 61.8889,
+        "frame_max_window_mean_uint8": 61.8889
+      }
     },
     {
       "task_id": "harvest_water_with_bucket",
       "split": "train",
       "role": "negative",
-      "path": "negative_cloud_sky_002.png",
+      "path": "negative_sky_above_pond_002.png",
       "review_id": "N02",
       "roi": [
         0.0,
@@ -619,45 +718,64 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        11,
-        8,
-        87,
-        74
+      "annotation": "水池上方的天空及草梢",
+      "sha256": "55b6c1399d3e16d94c231b4a8dd67dc8145bbf8b5d94ddd988ee9b63ec4d868b",
+      "world_group": 10665033,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_water_with_bucket/run_00/videos/episode_001.mp4",
+      "source_video_sha256": "c136d0553ec247dad8052a7332b5e51d8cd78c0de9099ad8778838a0d08da1c3",
+      "source_trace": "harvest_water_with_bucket/run_00/traces/episode_001.jsonl",
+      "source_episode": 1,
+      "source_episode_seed": 1,
+      "frame": 2,
+      "biome": "plains",
+      "biome_id": 1,
+      "camera_position_xyz": [
+        -165.5,
+        62.055999755859375,
+        243.5548858642578
       ],
-      "source_roi_normalized": [
-        0.11458333333333333,
-        0.08333333333333333,
-        0.90625,
-        0.7708333333333334
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "浅蓝天空斜视干扰样本，画面取自独立的无目标取景区。",
-      "sha256": "dbf243f65fb7ba4c96600f34d60343b40e9b204410d6da3c759edf95dad9c53d",
-      "world_group": 12084366,
-      "world_seed": 7413200,
-      "source_replay": "harvest_water_with_bucket-fixture-7413200.npz",
-      "frame": 13,
-      "source_sha256": "ded12ddb3cb1b658c651e1269a778b8249ef3e2c9c6bf031bcfc1dd4a41c6827",
-      "mission_sha256": "c587f9800a2825820cc44a0143d2892562835ba14df7b444e7aae6020be8fc51",
+      "source_frame_rgb_sha256": "a59d71a6c7cd5acd83ef6f85517f2569e85b0765a0f35fdf7f5bd0e1da39c37e",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "852ac921b741abfce95bccc8b341c9d43330b1cff413f3ef98cab163a2fd8571",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "air",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 16.5000 4.0000 43.1000 11.0000 -30.0000"
+      "source_roi_xyxy": [
+        52,
+        10,
+        76,
+        33
+      ],
+      "source_roi_normalized": [
+        0.5416666666666666,
+        0.10416666666666667,
+        0.7916666666666666,
+        0.34375
+      ],
+      "distractor_type": "sky_above_pond",
+      "source_heatmap": {
+        "path": "harvest_water_with_bucket/run_00/heatmaps/episode_001.npz",
+        "sha256": "84ce5a9d160f75e7d3bb0af7fe69a1c62cbfb7e264263396809b1b6676915128",
+        "key": "policy_heatmap",
+        "window_xyxy": [
+          38,
+          9,
+          47,
+          18
+        ],
+        "mean_uint8": 52.0494,
+        "frame_max_window_mean_uint8": 85.6049
+      }
     },
     {
       "task_id": "harvest_water_with_bucket",
       "split": "train",
       "role": "negative",
-      "path": "negative_sky_grass_003.png",
+      "path": "negative_blue_gray_sky_003.png",
       "review_id": "N03",
       "roi": [
         0.0,
@@ -665,45 +783,64 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        10,
-        21,
-        86,
-        68
+      "annotation": "蓝灰渐变天空",
+      "sha256": "68724b572ec8102c565356f74df9b416ff159f75adfb3e958bca2c34b6839988",
+      "world_group": 7818572,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_water_with_bucket/run_00/videos/episode_017.mp4",
+      "source_video_sha256": "4d703bd27b1889876860b0bab0c4e377ca1b5fa02b0e81c104a25515327d165a",
+      "source_trace": "harvest_water_with_bucket/run_00/traces/episode_017.jsonl",
+      "source_episode": 17,
+      "source_episode_seed": 17,
+      "frame": 0,
+      "biome": "plains",
+      "biome_id": 1,
+      "camera_position_xyz": [
+        2.5,
+        70.0,
+        246.5
       ],
-      "source_roi_normalized": [
-        0.10416666666666667,
-        0.21875,
-        0.8958333333333334,
-        0.7083333333333334
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "天空与草地干扰样本，画面取自独立的无目标取景区。",
-      "sha256": "8d95592dcbc1ec49816043c9e49fbff1bbaaa27fcd4d5a3f1aa19e327ad557ae",
-      "world_group": 6463620,
-      "world_seed": 7413201,
-      "source_replay": "harvest_water_with_bucket-fixture-7413201.npz",
-      "frame": 14,
-      "source_sha256": "79c698de69701a2738afcc4d91c15e3c8f971046f39cf49e6fa3512c55d84665",
-      "mission_sha256": "22b0725adba05800124a2d3d078fce35ca2e0a6c488dbd219684e6631b6974a5",
+      "source_frame_rgb_sha256": "fd27e69b287b7be7afdff16a496217f4de2808199c598ed94261ff31aa42f656",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "36d0f65ab877239e6413ac0a5836675ce403ee69ff214f7b082176865d4e30d9",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 1,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "air",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 32.5000 4.0000 43.1000 0.0000 -9.0000"
+      "source_roi_xyxy": [
+        64,
+        0,
+        95,
+        25
+      ],
+      "source_roi_normalized": [
+        0.6666666666666666,
+        0.0,
+        0.9895833333333334,
+        0.2604166666666667
+      ],
+      "distractor_type": "blue_gray_sky",
+      "source_heatmap": {
+        "path": "harvest_water_with_bucket/run_00/heatmaps/episode_017.npz",
+        "sha256": "3d13475701afdb8aaa8b1ab82ae273e03f3a82911ca7458bc7ea4cd2cf7f8f68",
+        "key": "policy_heatmap",
+        "window_xyxy": [
+          50,
+          0,
+          59,
+          9
+        ],
+        "mean_uint8": 27.1728,
+        "frame_max_window_mean_uint8": 27.1728
+      }
     },
     {
       "task_id": "harvest_water_with_bucket",
       "split": "train",
       "role": "negative",
-      "path": "negative_sky_tree_edge_004.png",
+      "path": "negative_clear_sky_004.png",
       "review_id": "N04",
       "roi": [
         0.0,
@@ -711,45 +848,64 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        8,
-        15,
-        81,
-        69
+      "annotation": "浅蓝晴空",
+      "sha256": "c79cc649abb9cb2feda03322cee653b2ddde7f256383050b262645b4c6c2db0d",
+      "world_group": 8562282,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_water_with_bucket/run_00/videos/episode_015.mp4",
+      "source_video_sha256": "6674e74ed3a812ec5bbd1191bae69724da054cbe4c856d6ca0e75b9ad2ddf93d",
+      "source_trace": "harvest_water_with_bucket/run_00/traces/episode_015.jsonl",
+      "source_episode": 15,
+      "source_episode_seed": 15,
+      "frame": 0,
+      "biome": "plains",
+      "biome_id": 1,
+      "camera_position_xyz": [
+        144.5,
+        80.0,
+        236.5
       ],
-      "source_roi_normalized": [
-        0.08333333333333333,
-        0.15625,
-        0.84375,
-        0.71875
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "天空与树冠边缘干扰样本，画面取自独立的无目标取景区。",
-      "sha256": "6bbd8ae6ee9cfbe6ecbfa4bfd96974bc05afa7e415984b365b534e44164c0659",
-      "world_group": 12084366,
-      "world_seed": 7413200,
-      "source_replay": "harvest_water_with_bucket-fixture-7413200.npz",
-      "frame": 15,
-      "source_sha256": "ded12ddb3cb1b658c651e1269a778b8249ef3e2c9c6bf031bcfc1dd4a41c6827",
-      "mission_sha256": "c587f9800a2825820cc44a0143d2892562835ba14df7b444e7aae6020be8fc51",
+      "source_frame_rgb_sha256": "c6a7ffe742935406b572c5249102c3e7303558171fc3be94ac17f43ba0a1e566",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "208045b9fab5f70fdc3f7673e071fa887e6c65b4191ff1ccbd96cf1e61b85cce",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "air",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 48.5000 4.0000 43.1000 0.0000 -21.0000"
+      "source_roi_xyxy": [
+        50,
+        0,
+        81,
+        24
+      ],
+      "source_roi_normalized": [
+        0.5208333333333334,
+        0.0,
+        0.84375,
+        0.25
+      ],
+      "distractor_type": "clear_sky",
+      "source_heatmap": {
+        "path": "harvest_water_with_bucket/run_00/heatmaps/episode_015.npz",
+        "sha256": "e2695330ed0f7aab259900f0224697e0143654a5aae28247ae7accca6413502d",
+        "key": "policy_heatmap",
+        "window_xyxy": [
+          41,
+          0,
+          50,
+          9
+        ],
+        "mean_uint8": 19.2469,
+        "frame_max_window_mean_uint8": 19.2469
+      }
     },
     {
       "task_id": "harvest_water_with_bucket",
       "split": "train",
       "role": "negative",
-      "path": "negative_sky_stone_edge_005.png",
+      "path": "negative_grass_skyline_005.png",
       "review_id": "N05",
       "roi": [
         0.0,
@@ -757,45 +913,64 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        12,
-        16,
-        86,
-        69
+      "annotation": "草坡与蓝天交界",
+      "sha256": "e9b41cf407a6e15e2e862950bacf9d2f27bbd1a289d676c6930ebca502b462f4",
+      "world_group": 624467,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_water_with_bucket/run_00/videos/episode_007.mp4",
+      "source_video_sha256": "d7213806c5bba84393bf62a898796755916a12d25284e21e2b4c473ef1160580",
+      "source_trace": "harvest_water_with_bucket/run_00/traces/episode_007.jsonl",
+      "source_episode": 7,
+      "source_episode_seed": 7,
+      "frame": 0,
+      "biome": "plains",
+      "biome_id": 1,
+      "camera_position_xyz": [
+        -121.5,
+        69.0,
+        247.5
       ],
-      "source_roi_normalized": [
-        0.125,
-        0.16666666666666666,
-        0.8958333333333334,
-        0.71875
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "天空与石壁边缘干扰样本，画面取自独立的无目标取景区。",
-      "sha256": "3920f4106934d37dddc984046d67c0efe4010e4f358623d5e731c837286b4bc2",
-      "world_group": 6463620,
-      "world_seed": 7413201,
-      "source_replay": "harvest_water_with_bucket-fixture-7413201.npz",
-      "frame": 16,
-      "source_sha256": "79c698de69701a2738afcc4d91c15e3c8f971046f39cf49e6fa3512c55d84665",
-      "mission_sha256": "22b0725adba05800124a2d3d078fce35ca2e0a6c488dbd219684e6631b6974a5",
+      "source_frame_rgb_sha256": "5f82cdb1565fef8c4efea16e99ae3c4a6fb119e65fa7532ce0c2c9c05b66c32c",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "96d191f18442fcf57be4983c7df4c739dc40ebabb807d386cfedb30b24457b20",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 1,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "air",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 64.5000 4.0000 43.1000 0.0000 -13.0000"
+      "source_roi_xyxy": [
+        77,
+        15,
+        96,
+        39
+      ],
+      "source_roi_normalized": [
+        0.8020833333333334,
+        0.15625,
+        1.0,
+        0.40625
+      ],
+      "distractor_type": "grass_skyline",
+      "source_heatmap": {
+        "path": "harvest_water_with_bucket/run_00/heatmaps/episode_007.npz",
+        "sha256": "13bb76d938188287d7fca0f74d94a0246234ed11d2e2026d686d628d0b4db796",
+        "key": "policy_heatmap",
+        "window_xyxy": [
+          54,
+          15,
+          63,
+          24
+        ],
+        "mean_uint8": 14.0123,
+        "frame_max_window_mean_uint8": 18.5309
+      }
     },
     {
       "task_id": "harvest_water_with_bucket",
       "split": "train",
       "role": "negative",
-      "path": "negative_ice_006.png",
+      "path": "negative_sun_sky_006.png",
       "review_id": "N06",
       "roi": [
         0.0,
@@ -803,45 +978,64 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        23,
-        14,
-        78,
-        63
+      "annotation": "蓝天与日光",
+      "sha256": "17d8dfaacf185a51b55c7f97350c19071ecc60e8208d5658d4b4b0f36ac9d591",
+      "world_group": 2790360,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_water_with_bucket/run_00/videos/episode_002.mp4",
+      "source_video_sha256": "267db22d523fbf14d83017290520c0d9b021e71be9fa73bc682b486a8b6bfbba",
+      "source_trace": "harvest_water_with_bucket/run_00/traces/episode_002.jsonl",
+      "source_episode": 2,
+      "source_episode_seed": 2,
+      "frame": 469,
+      "biome": "plains",
+      "biome_id": 1,
+      "camera_position_xyz": [
+        -70.05284118652344,
+        68.1767578125,
+        232.27764892578125
       ],
-      "source_roi_normalized": [
-        0.23958333333333334,
-        0.14583333333333334,
-        0.8125,
-        0.65625
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "冰干扰样本，画面取自独立的无目标取景区。",
-      "sha256": "ff402a0554aaf4a12e98a52d424b19cc04f5852618511456d27b0bb3a5e76316",
-      "world_group": 12084366,
-      "world_seed": 7413200,
-      "source_replay": "harvest_water_with_bucket-fixture-7413200.npz",
-      "frame": 17,
-      "source_sha256": "ded12ddb3cb1b658c651e1269a778b8249ef3e2c9c6bf031bcfc1dd4a41c6827",
-      "mission_sha256": "c587f9800a2825820cc44a0143d2892562835ba14df7b444e7aae6020be8fc51",
+      "source_frame_rgb_sha256": "740657abfaed71e65066b64c222185e99ef542183c34a4365005353dd89b65a1",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "598558b411e9b1f9c5eb4bb482aa8fe0997e26ac2ac78ac77a242774bc889083",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "ice",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 80.5000 4.0000 43.2800 -0.0000 10.2169"
+      "source_roi_xyxy": [
+        35,
+        5,
+        57,
+        29
+      ],
+      "source_roi_normalized": [
+        0.3645833333333333,
+        0.052083333333333336,
+        0.59375,
+        0.3020833333333333
+      ],
+      "distractor_type": "sun_sky",
+      "source_heatmap": {
+        "path": "harvest_water_with_bucket/run_00/heatmaps/episode_002.npz",
+        "sha256": "758e2ead4b8b0cf0c93e2c299b52f0a46c5e9846dd51f5a2063b9eb3cb2faa93",
+        "key": "policy_heatmap",
+        "window_xyxy": [
+          25,
+          5,
+          34,
+          14
+        ],
+        "mean_uint8": 13.3704,
+        "frame_max_window_mean_uint8": 15.321
+      }
     },
     {
       "task_id": "harvest_water_with_bucket",
       "split": "train",
       "role": "negative",
-      "path": "negative_grass_007.png",
+      "path": "negative_tree_skyline_007.png",
       "review_id": "N07",
       "roi": [
         0.0,
@@ -849,45 +1043,64 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        18,
-        29,
-        82,
-        66
+      "annotation": "远树与蓝天交界",
+      "sha256": "87def206e47597daa4456ea3e275544f85476ac5023a1288a36ef4803edf0dbc",
+      "world_group": 2889558,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_water_with_bucket/run_00/videos/episode_014.mp4",
+      "source_video_sha256": "0e5c8b55081c194bc627a10532d9b19ee7ef59cd9a5662c52ef10117c275a41d",
+      "source_trace": "harvest_water_with_bucket/run_00/traces/episode_014.jsonl",
+      "source_episode": 14,
+      "source_episode_seed": 14,
+      "frame": 940,
+      "biome": "plains",
+      "biome_id": 1,
+      "camera_position_xyz": [
+        134.4533233642578,
+        64.12129974365234,
+        181.97296142578125
       ],
-      "source_roi_normalized": [
-        0.1875,
-        0.3020833333333333,
-        0.8541666666666666,
-        0.6875
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "草地干扰样本，画面取自独立的无目标取景区。",
-      "sha256": "fa0fcb0c9590d1a23e6a76ef3adf8e8e26747a6c2d987456a3db3c332578568e",
-      "world_group": 6463620,
-      "world_seed": 7413201,
-      "source_replay": "harvest_water_with_bucket-fixture-7413201.npz",
-      "frame": 20,
-      "source_sha256": "79c698de69701a2738afcc4d91c15e3c8f971046f39cf49e6fa3512c55d84665",
-      "mission_sha256": "22b0725adba05800124a2d3d078fce35ca2e0a6c488dbd219684e6631b6974a5",
+      "source_frame_rgb_sha256": "4ae2532fbf554327aab72a4225502cb2f3c5e3d3c36f5547ed83aed9d6f2f473",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "f938544dcebb25f513f13e6a5c14b34c341c97415c3194357ef31c1cf33e99c9",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 1,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "grass block",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 95.8000 4.0000 42.9600 -13.8462 29.2787"
+      "source_roi_xyxy": [
+        16,
+        4,
+        44,
+        28
+      ],
+      "source_roi_normalized": [
+        0.16666666666666666,
+        0.041666666666666664,
+        0.4583333333333333,
+        0.2916666666666667
+      ],
+      "distractor_type": "tree_skyline",
+      "source_heatmap": {
+        "path": "harvest_water_with_bucket/run_00/heatmaps/episode_014.npz",
+        "sha256": "68dc4b8bbe81012671b71716d81825f192d69b19427437f3772eb9a0b5f49ace",
+        "key": "policy_heatmap",
+        "window_xyxy": [
+          15,
+          5,
+          24,
+          14
+        ],
+        "mean_uint8": 12.0,
+        "frame_max_window_mean_uint8": 15.0
+      }
     },
     {
       "task_id": "harvest_water_with_bucket",
       "split": "train",
       "role": "negative",
-      "path": "negative_stone_008.png",
+      "path": "negative_cliff_skyline_008.png",
       "review_id": "N08",
       "roi": [
         0.0,
@@ -895,39 +1108,58 @@
         1.0,
         1.0
       ],
-      "source_roi_xyxy": [
-        23,
-        13,
-        74,
-        64
+      "annotation": "坡顶与浅蓝天际线",
+      "sha256": "e3fa95ea21f8304b3ad986c4c5d875562660e92f70c11c7f2eddccbdee0c2c9d",
+      "world_group": 4078626,
+      "source_kind": "original LS-Imagine evaluation, naturally generated MineDojo world",
+      "source_video": "harvest_water_with_bucket/run_00/videos/episode_009.mp4",
+      "source_video_sha256": "55371876ec50e3891a6ca6c1eb3f5a825e3fa2cc1d8b9a69ee77ef08a2d3a0f4",
+      "source_trace": "harvest_water_with_bucket/run_00/traces/episode_009.jsonl",
+      "source_episode": 9,
+      "source_episode_seed": 9,
+      "frame": 365,
+      "biome": "plains",
+      "biome_id": 1,
+      "camera_position_xyz": [
+        -87.4012680053711,
+        65.25220489501953,
+        260.2336120605469
       ],
-      "source_roi_normalized": [
-        0.23958333333333334,
-        0.13541666666666666,
-        0.7708333333333334,
-        0.6666666666666666
+      "source_frame_rgb_size": [
+        256,
+        160
       ],
-      "annotation": "石头干扰样本，画面取自独立的无目标取景区。",
-      "sha256": "45fd2f909331f317c8c8d0d0a6a9d8cab8dc048922f0e36d8ce4fad0fbbba472",
-      "world_group": 12084366,
-      "world_seed": 7413200,
-      "source_replay": "harvest_water_with_bucket-fixture-7413200.npz",
-      "frame": 22,
-      "source_sha256": "ded12ddb3cb1b658c651e1269a778b8249ef3e2c9c6bf031bcfc1dd4a41c6827",
-      "mission_sha256": "c587f9800a2825820cc44a0143d2892562835ba14df7b444e7aae6020be8fc51",
+      "source_frame_rgb_sha256": "2a3e80aae32c2577e8d82a5146f9468f75d4793005907d60eaf71d7a6f30323f",
       "source_rgb_size": [
         96,
         96
       ],
-      "source_frame_rgb_sha256": "ab47a70846ce1d2ee0e6ade6fba672b80b585bfac3b6af104b2d1218d002b819",
-      "source_kind": "MineDojo authored training reference scene",
-      "source_scene": 0,
-      "hud_mask_sha256": "1bf96e7cc3b2b8d32210e01ada32af3d2beca1d223713b908a03b1ff5f4bba82",
-      "center_ray": {
-        "block": "stone",
-        "entity": "null"
-      },
-      "source_camera": "/tp @p 111.8000 4.0000 42.9600 -18.9390 8.1794"
+      "source_roi_xyxy": [
+        14,
+        2,
+        39,
+        28
+      ],
+      "source_roi_normalized": [
+        0.14583333333333334,
+        0.020833333333333332,
+        0.40625,
+        0.2916666666666667
+      ],
+      "distractor_type": "cliff_skyline",
+      "source_heatmap": {
+        "path": "harvest_water_with_bucket/run_00/heatmaps/episode_009.npz",
+        "sha256": "a7802da03f53030856ed422a997442d0b92e61834d046d0d1b8b46b3b02d5316",
+        "key": "policy_heatmap",
+        "window_xyxy": [
+          13,
+          5,
+          22,
+          14
+        ],
+        "mean_uint8": 11.6173,
+        "frame_max_window_mean_uint8": 13.8642
+      }
     }
   ]
 }
